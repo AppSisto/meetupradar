@@ -1,28 +1,22 @@
 {
- "updatedAt": "2026-11-30T16:48:11.518Z",
+ "updatedAt": "2026-11-30T22:20:41.411Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 110
+   "count": 116
   },
   {
    "name": "Luma",
    "ok": true,
-   "count": 15
+   "count": 18
   },
   {
    "name": "Eventbrite",
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZTNCa4v3Y1q9eb2Yq34\"}"
   }
  ],
  "events": [
@@ -1221,7 +1215,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-17T18:25:13.827Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "[REMOTE] AI Agents in Our Daily Work – Where Do We Still Take Over?",
@@ -1309,7 +1303,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-16T19:29:44.121Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Women in AI: Meetup #3",
@@ -1349,7 +1343,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Agentic Development",
@@ -1373,7 +1367,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Agentic AI for Software Testing with Enterprise Tools",
@@ -1393,7 +1387,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-26T15:02:03.870Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "AI Masterclass Roadshow 2026: Budoucnost AI kontaktního centra – strategie a vize",
@@ -1445,7 +1439,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "AI jam #2 (ReactGirls & Sky)",
@@ -1467,7 +1461,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-14T21:19:28.334Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Build a weekly AI agent in Claude Cowork without coding",
@@ -1487,7 +1481,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "AI Legal Intro: jak používat AI naplno a bez právních rizik + networking",
@@ -1507,7 +1501,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
+  },
+  {
+   "title": "[Webinar] Google AI Deep Dive - Platform Engineering on GKE",
+   "start": "2026-12-04T18:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "webinář",
+   "url": "https://www.meetup.com/berlin-enterprise-ai/events/317649418/",
+   "organizer": "Berlin Enterprise AI",
+   "description": "Important: Register on the event website to receive the joining link. (rsvp on meetup will NOT receive anything). This is virtual event for our AI global community, please double-check your local time. Can't make it live? Register anyway to receive the webinar recording. The AI Deep Dive Series is a hands-on virtual initiative designed to empower developers to architect the next generation of Agentic AI. Moving…",
+   "image": "https://secure.meetupstatic.com/photos/event/4/0/d/9/highres_535156601.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "7b716c9180",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-11-30T22:20:41.411Z",
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Google AI Deep Dive (Ep 6) - Platform Engineering on GKE using Gemini",
@@ -1527,7 +1541,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-13T17:07:59.134Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -1621,7 +1635,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-26T15:02:03.870Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "PyData Global 2026",
@@ -1657,7 +1671,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-21T22:08:09.081Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "TechMeetup #45: Product & Business",
@@ -1680,7 +1694,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-11-26T18:56:53.331Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Trustworthy AI in Customer Service",
@@ -1700,7 +1714,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
@@ -1720,7 +1734,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Claude Code, Playwright i agenty AI w codziennej pracy testera 🎤",
@@ -1740,7 +1754,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Od kosztu defektu do ROI agentów AI: Jak rozmawiać o jakości w 2027 roku? 🎤",
@@ -1760,7 +1774,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "[BEZPŁATNIE] Szybka i tania klasyfikacja AI z wykorzystaniem modelu Jev",
@@ -1780,7 +1794,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "AI w ofertach, mailach i dokumentach – warsztat bez programowania",
@@ -1800,7 +1814,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-20T17:43:09.172Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "AI Makers / 02 — Product Strategy in a World of AI Labs",
@@ -1824,7 +1838,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "XMAS AI Battle",
@@ -1849,7 +1863,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -1890,7 +1904,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Shipping Reliable LLMs and the Rise of AI Engineering",
@@ -1910,7 +1924,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -1950,7 +1964,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -1971,7 +1985,31 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-11-30T16:48:11.518Z"
+   "lastSeen": "2026-11-30T22:20:41.411Z"
+  },
+  {
+   "title": "prg.ai Minor Industry Talks: Apify",
+   "start": "2026-12-17T16:30:00.000Z",
+   "end": "2026-12-17T20:00:00.000Z",
+   "online": false,
+   "city": "Praha",
+   "venue": "Apify",
+   "address": "Apify, Na Příkopě 959/27, Staré Město, 110 00 Praha-Praha 1, Česko",
+   "type": "meetup",
+   "url": "https://lu.ma/6skjx0hn",
+   "organizer": "Personal",
+   "description": "",
+   "image": "https://images.lumacdn.com/uploads/dy/3d2eadf6-2341-42aa-ac31-daf750d14051.png",
+   "price": {
+    "free": true
+   },
+   "soldOut": false,
+   "source": "Luma",
+   "id": "e704d60293",
+   "allDay": false,
+   "region": "praha",
+   "firstSeen": "2026-11-30T22:20:41.411Z",
+   "lastSeen": "2026-11-30T22:20:41.411Z"
   },
   {
    "title": "Discovery – AI/ML in 5G (AI for Good)",
