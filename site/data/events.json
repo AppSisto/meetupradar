@@ -1,22 +1,28 @@
 {
- "updatedAt": "2026-12-02T06:47:44.609Z",
+ "updatedAt": "2026-12-03T04:51:13.493Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 117
+   "count": 114
   },
   {
    "name": "Luma",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "name": "Eventbrite",
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
+  },
+  {
+   "name": "AI hledání",
+   "ok": false,
+   "count": 0,
+   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheC7HGhM6v9WwiZCFrDF\"}"
   }
  ],
  "events": [
@@ -1439,7 +1445,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Beyond PowerPoint: Build Slides with AI That Animate, Speak and Answer Back",
@@ -1460,7 +1466,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "AI jam #2 (ReactGirls & Sky)",
@@ -1482,7 +1488,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-14T21:19:28.334Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Build a weekly AI agent in Claude Cowork without coding",
@@ -1502,7 +1508,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
+  },
+  {
+   "title": "Neo4j GraphRAG vs. Plain Vector RAG, Scored by a Benchmark",
+   "start": "2026-12-03T20:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/jug-oberpfalz/events/317676097/",
+   "organizer": "JUG Oberpfalz",
+   "description": "Welcome to the JUG Oberpfalz Online Live Coding Sessions! Our online sessions are held in English and streamed live on YouTube. The recording will be available afterwards. Join the live chat, ask questions, and follow along as we explore what the next generation of software development might look like. This session is hosted by Johannes Rabauer with special guest Jennifer Reif from Neo4j. Session Topic I don't know…",
+   "image": "https://secure.meetupstatic.com/photos/event/9/6/4/3/highres_537398467.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "f45def992e",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-03T04:51:13.493Z",
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "AI Legal Intro: jak používat AI naplno a bez právních rizik + networking",
@@ -1522,7 +1548,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Von null zum eigenen KI-generierten GTM-Setup: AI 101 || FREE Community Training",
@@ -1542,7 +1568,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "[Webinar] Google AI Deep Dive - Platform Engineering on GKE",
@@ -1562,7 +1588,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-30T22:20:41.411Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Google AI Deep Dive (Ep 6) - Platform Engineering on GKE using Gemini",
@@ -1582,7 +1608,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-13T17:07:59.134Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
+  },
+  {
+   "title": "Agentic Coding: Was 1.400 Runs wirklich zeigen",
+   "start": "2026-12-04T20:30:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/my-coding-zone/events/317175422/",
+   "organizer": "My Coding Zone",
+   "description": "Bringt es wirklich etwas, eurem Coding-Agent für jede TDD-Phase eigene Sub-Agents zu geben? Ist Opus sein Geld gegenüber Sonnet wert? Und ändert der Prompt-Stil am Ergebnis überhaupt etwas? Die meisten Teams beantworten das aus dem Bauch heraus. Wir messen es. Unser quelloffenes Forschungs-Framework fährt kontrollierte Experimente über fünf Dimensionen: Workflow-Architektur vom One-Shot-„Vibe Coding\" bis zu strikt…",
+   "image": "https://secure.meetupstatic.com/photos/event/6/6/7/1/highres_536846225.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "bc3332a9a9",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-03T04:51:13.493Z",
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -1712,7 +1758,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-21T22:08:09.081Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "TechMeetup #45: Product & Business",
@@ -1735,7 +1781,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-11-26T18:56:53.331Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Trustworthy AI in Customer Service",
@@ -1755,7 +1801,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
@@ -1775,7 +1821,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Claude Code, Playwright i agenty AI w codziennej pracy testera 🎤",
@@ -1795,7 +1841,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Od kosztu defektu do ROI agentów AI: Jak rozmawiać o jakości w 2027 roku? 🎤",
@@ -1815,7 +1861,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "[BEZPŁATNIE] Szybka i tania klasyfikacja AI z wykorzystaniem modelu Jev",
@@ -1835,7 +1881,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "AI w ofertach, mailach i dokumentach – warsztat bez programowania",
@@ -1855,7 +1901,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-20T17:43:09.172Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines",
@@ -1875,7 +1921,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "AI Makers / 02 — Product Strategy in a World of AI Labs",
@@ -1899,7 +1945,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "XMAS AI Battle",
@@ -1924,7 +1970,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -1965,7 +2011,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "Shipping Reliable LLMs and the Rise of AI Engineering",
@@ -1985,7 +2031,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -2025,7 +2071,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2046,7 +2092,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-02T06:47:44.609Z"
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2105,6 +2151,26 @@
    "region": "online",
    "firstSeen": "2026-11-16T13:32:51.479Z",
    "lastSeen": "2026-11-16T13:32:51.479Z"
+  },
+  {
+   "title": "Local AI Is 'a Curiosity at Best'. We Make It Read Invoices in Micronaut ",
+   "start": "2026-12-23T20:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/jug-oberpfalz/events/317557062/",
+   "organizer": "JUG Oberpfalz",
+   "description": "Welcome to the JUG Oberpfalz Online Live Coding Sessions! Our online sessions are held in English and streamed live on YouTube. The recording will be available afterwards. Join the live chat, ask questions, and follow along as we explore what the next generation of software development might look like. This session is hosted by Johannes Rabauer with special guest Graeme Rocher from Oracle. Session Topic You drop a…",
+   "image": "https://secure.meetupstatic.com/photos/event/9/1/c/1/highres_537277313.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "3a9721d6bf",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-03T04:51:13.493Z",
+   "lastSeen": "2026-12-03T04:51:13.493Z"
   },
   {
    "title": "AI konference eBRÁNA",
