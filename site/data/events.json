@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-03T04:51:13.493Z",
+ "updatedAt": "2026-12-03T11:17:05.860Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 114
+   "count": 123
   },
   {
    "name": "Luma",
@@ -14,15 +14,8 @@
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "count": 0,
-   "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheC7HGhM6v9WwiZCFrDF\"}"
+   "ok": true,
+   "count": 19
   }
  ],
  "events": [
@@ -1466,7 +1459,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "AI jam #2 (ReactGirls & Sky)",
@@ -1488,7 +1481,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-14T21:19:28.334Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Build a weekly AI agent in Claude Cowork without coding",
@@ -1508,7 +1501,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Neo4j GraphRAG vs. Plain Vector RAG, Scored by a Benchmark",
@@ -1528,7 +1521,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "AI Legal Intro: jak používat AI naplno a bez právních rizik + networking",
@@ -1548,7 +1541,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Von null zum eigenen KI-generierten GTM-Setup: AI 101 || FREE Community Training",
@@ -1568,7 +1561,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "[Webinar] Google AI Deep Dive - Platform Engineering on GKE",
@@ -1588,7 +1581,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-30T22:20:41.411Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Google AI Deep Dive (Ep 6) - Platform Engineering on GKE using Gemini",
@@ -1608,7 +1601,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-13T17:07:59.134Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Agentic Coding: Was 1.400 Runs wirklich zeigen",
@@ -1628,7 +1621,26 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
+  },
+  {
+   "title": "AI in Europe - how Prague departments benchmark",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "allDay": true,
+   "online": false,
+   "city": "Praha",
+   "venue": "Prague Boutique Residence",
+   "address": "453 Jilská, Praha 1",
+   "type": "akce",
+   "url": "https://www.eventbrite.com/e/ai-in-europe-how-prague-departments-benchmark-tickets-2005589669691",
+   "description": "Join us in person to explore how AI is shaping departments worldwide and what’s next on the Westrrn European stage!",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188192787%2F2982537829351%2F1%2Foriginal.png?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=c2893711bdc8307d7082f66678fc3547",
+   "source": "Eventbrite",
+   "id": "3e7485366d",
+   "region": "praha",
+   "firstSeen": "2026-12-03T11:17:05.860Z",
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -1758,7 +1770,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-21T22:08:09.081Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "TechMeetup #45: Product & Business",
@@ -1781,7 +1793,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-11-26T18:56:53.331Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Trustworthy AI in Customer Service",
@@ -1801,7 +1813,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
@@ -1821,7 +1833,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Claude Code, Playwright i agenty AI w codziennej pracy testera 🎤",
@@ -1841,7 +1853,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Od kosztu defektu do ROI agentów AI: Jak rozmawiać o jakości w 2027 roku? 🎤",
@@ -1861,7 +1873,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "[BEZPŁATNIE] Szybka i tania klasyfikacja AI z wykorzystaniem modelu Jev",
@@ -1881,7 +1893,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "AI w ofertach, mailach i dokumentach – warsztat bez programowania",
@@ -1901,7 +1913,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-20T17:43:09.172Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines",
@@ -1921,7 +1933,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "AI Makers / 02 — Product Strategy in a World of AI Labs",
@@ -1945,7 +1957,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "XMAS AI Battle",
@@ -1970,7 +1982,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -2011,7 +2023,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "Shipping Reliable LLMs and the Rise of AI Engineering",
@@ -2031,7 +2043,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -2071,7 +2083,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2092,7 +2104,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2170,7 +2182,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-03T04:51:13.493Z"
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2268,6 +2280,26 @@
    "region": "cz",
    "firstSeen": "2026-11-14T12:05:07.547Z",
    "lastSeen": "2026-11-14T12:05:07.547Z"
+  },
+  {
+   "title": "AI Is Accelerating Software Delivery — But Who Is Governing It?",
+   "start": "2027-01-28T10:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/codenow/events/317479218/",
+   "organizer": "CodeNOW",
+   "description": "AI coding agents can now produce software at a speed that would have seemed extraordinary only recently. But accelerating the creation of software also accelerates everything surrounding it: changes, dependencies, deployments, risks and complexity. Enterprises therefore need their governance and delivery infrastructure to accelerate too. What we will cover The arrival of AI-assisted software delivery: how co-pilots,…",
+   "image": "https://secure.meetupstatic.com/photos/event/b/1/c/c/highres_537405516.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "b798008804",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-03T11:17:05.860Z",
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
@@ -2699,6 +2731,25 @@
    "region": "praha",
    "firstSeen": "2026-11-26T15:02:03.870Z",
    "lastSeen": "2026-11-26T15:02:03.870Z"
+  },
+  {
+   "title": "HackerX - Prague (AI) - Employer Ticket - 10/14",
+   "start": "2027-10-14",
+   "end": "2027-10-14",
+   "allDay": true,
+   "online": false,
+   "city": "Praha",
+   "venue": "Prague",
+   "address": "Job Fair, Prague",
+   "type": "akce",
+   "url": "https://www.eventbrite.com/e/hackerx-prague-ai-employer-ticket-1014-tickets-2004555553622",
+   "description": "Meet AI, full-stack and forward deployed engineers in Prague.",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197696327%2F84283668488%2F1%2Foriginal.20261110-170135?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=be443488451eaca1d36f6ca47f3968e8",
+   "source": "Eventbrite",
+   "id": "92e18d15ca",
+   "region": "praha",
+   "firstSeen": "2026-12-03T11:17:05.860Z",
+   "lastSeen": "2026-12-03T11:17:05.860Z"
   }
  ]
 }
