@@ -8,64 +8,8 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:a4f02b5896@meetupradar
-DTSTAMP:20261203T111700Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261204
-SUMMARY:Power Conference 2026
-LOCATION:Clarion Congress Hotel Prague (workshopy 2. 12.)\, Cubex Centrum
-  Praha (hlavní program 3. 12.)\, Praha
-DESCRIPTION:Středoevropská konference o Microsoft Power Platform\, Micr
- osoft Fabric a firemní AI v reálném provozu. První den jsou workshop
- y\, druhý den hlavní konference.\n\nhttps://www.powerconference.cz/
-URL:https://www.powerconference.cz/
-END:VEVENT
-BEGIN:VEVENT
-UID:9b3de63cfe@meetupradar
-DTSTAMP:20261203T111700Z
-DTSTART:20261202T150000Z
-DTEND:20261202T180000Z
-SUMMARY:Women in AI: Meetup #3
-LOCATION:Healthy Longevity Café\, Opletalova 28\, Praha
-DESCRIPTION:Třetí komunitní setkání Women in AI v Praze. Akce je uve
- dená v kalendáři Brno.AI\, vlastní stránku akce se ověřit nepoda
- řilo.\n\nhttps://www.brno.ai/en/events
-URL:https://www.brno.ai/en/events
-END:VEVENT
-BEGIN:VEVENT
-UID:b03a363261@meetupradar
-DTSTAMP:20261203T111700Z
-DTSTART:20261202T163000Z
-DTEND:20261202T183000Z
-SUMMARY:81. pražský sraz přátel PHP@Alma Career
-LOCATION:Alma Career\, Menclova 2538/2
-DESCRIPTION:Ahoj Péhápkaři! Zveme vás na další sraz komunity. 17:30
-  – open doors 18:00 – přednášky 20:00 – kvíz & networking Prog
- ram: 🎤 Jiří Matula – Stavba chytrého domu: od „nechci“ po na
- sazení do produkce 🎤 Milan Šulc – Ynfra: software factory tools 
- 🎤 Jirka Pudil: Novinky v PHP 2026 Jiří Matula: Stavba chytrého dom
- u: od „nechci“ po nasazení do produkce Software developer – Seduo
-  Budu povídat o tom\, jak probíhala realizace…\n\nhttps://www.meetup
- .com/pra%C5%BEske-srazy-p%C5%99atel-php-pehapkari-cz/events/317557804/
-URL:https://www.meetup.com/pra%C5%BEske-srazy-p%C5%99atel-php-pehapkari-c
- z/events/317557804/
-END:VEVENT
-BEGIN:VEVENT
-UID:8452189ea8@meetupradar
-DTSTAMP:20261203T111700Z
-DTSTART:20261202T170000Z
-DTEND:20261202T210000Z
-SUMMARY:Agentic Development
-LOCATION:Apify\, Apify\, Na Příkopě 959/27\, Staré Město\, 110 00 Pr
- aha-Praha 1\, Česko
-DESCRIPTION:ROUVY is the world's leading realistic indoor cycling platfor
- m. It allows athletes to exercise\, compete\, ride with friends for fun\
- , and much more.\n\nhttps://lu.ma/2eb30aiv
-URL:https://lu.ma/2eb30aiv
-END:VEVENT
-BEGIN:VEVENT
 UID:9bbb72b93e@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART:20261203T073000Z
 DTEND:20261203T150000Z
 SUMMARY:AI Fórum: Od výzkumu k řešením pro průmysl
@@ -78,7 +22,7 @@ URL:https://www.brno.ai/en/events
 END:VEVENT
 BEGIN:VEVENT
 UID:e713489a73@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
 SUMMARY:AI jam #2 (ReactGirls & Sky)
@@ -95,7 +39,7 @@ URL:https://www.meetup.com/reactgirls/events/316938596/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e7485366d@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:AI in Europe - how Prague departments benchmark
@@ -109,7 +53,7 @@ URL:https://www.eventbrite.com/e/ai-in-europe-how-prague-departments-benc
 END:VEVENT
 BEGIN:VEVENT
 UID:7a75a6d6f2@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:AI Suverenita 2026
@@ -122,7 +66,7 @@ URL:https://vikendo.cz/events/ai-suverenita-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:2d492de7bb@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART:20261210T170000Z
 DTEND:20261210T200000Z
 SUMMARY:AI Makers / 02 — Product Strategy in a World of AI Labs
@@ -135,7 +79,7 @@ URL:https://lu.ma/4i0m8d0u
 END:VEVENT
 BEGIN:VEVENT
 UID:75f666e1be@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART:20261214T160000Z
 DTEND:20261214T210000Z
 SUMMARY:XMAS AI Battle
@@ -146,7 +90,7 @@ URL:https://lu.ma/strv-xmasaibattle
 END:VEVENT
 BEGIN:VEVENT
 UID:e704d60293@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART:20261217T163000Z
 DTEND:20261217T200000Z
 SUMMARY:prg.ai Minor Industry Talks: Apify
@@ -157,7 +101,7 @@ URL:https://lu.ma/6skjx0hn
 END:VEVENT
 BEGIN:VEVENT
 UID:06e9df1a3c@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Kybernetická bezpečnost v době AI
@@ -169,7 +113,7 @@ URL:https://kbai.pef.czu.cz/
 END:VEVENT
 BEGIN:VEVENT
 UID:725a793531@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:CIO Agenda 2027: Když stroje útočí
@@ -181,7 +125,7 @@ URL:https://www.cioagenda.cz/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebc7bb63f9@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:HackerX - Prague (AI) - Employer Ticket - 2/11
@@ -194,7 +138,7 @@ URL:https://www.eventbrite.com/e/hackerx-prague-ai-employer-ticket-211-ti
 END:VEVENT
 BEGIN:VEVENT
 UID:0df3e7c2ed@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Future 2027
@@ -206,7 +150,7 @@ URL:https://cc.cz/future-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:f01c1eb974@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART:20270218T080000Z
 DTEND:20270218T140000Z
 SUMMARY:IT ve zdravotnictví
@@ -218,7 +162,7 @@ URL:https://zdravotnictvi.konference.cz/
 END:VEVENT
 BEGIN:VEVENT
 UID:9d708f321f@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:HIPTHER AI Summit Prague 2027
@@ -230,7 +174,7 @@ URL:https://hipther.com/events/prague/
 END:VEVENT
 BEGIN:VEVENT
 UID:b6292f41b6@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
 SUMMARY:Hackathon veřejné správy ver. 8.1
@@ -243,7 +187,7 @@ URL:https://www.hackujstat.cz/
 END:VEVENT
 BEGIN:VEVENT
 UID:28a0688f31@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:HackerX - Prague (AI) - Employer Ticket - 4/8
@@ -256,7 +200,7 @@ URL:https://www.eventbrite.com/e/hackerx-prague-ai-employer-ticket-48-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:19805d84b5@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:Machine Learning Prague 2027
@@ -269,7 +213,7 @@ URL:https://www.mlprague.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:d9bda1798a@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART:20270519T063000Z
 DTEND:20270520T160000Z
 SUMMARY:Data Point Prague 2027
@@ -281,7 +225,7 @@ URL:https://datapointprague.cz/
 END:VEVENT
 BEGIN:VEVENT
 UID:4ebc3fd42f@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:WebExpo 2027
@@ -293,7 +237,7 @@ URL:https://www.webexpo.net/
 END:VEVENT
 BEGIN:VEVENT
 UID:92e18d15ca@meetupradar
-DTSTAMP:20261203T111700Z
+DTSTAMP:20261204T055200Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:HackerX - Prague (AI) - Employer Ticket - 10/14
