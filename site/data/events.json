@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-04T08:16:36.854Z",
+ "updatedAt": "2026-12-04T17:53:06.547Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 133
+   "count": 134
   },
   {
    "name": "Luma",
@@ -1582,7 +1582,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-30T22:20:41.411Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Google AI Deep Dive (Ep 6) - Platform Engineering on GKE using Gemini",
@@ -1602,7 +1602,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-13T17:07:59.134Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Agentic Coding: Was 1.400 Runs wirklich zeigen",
@@ -1622,7 +1622,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "AI in Europe - how Prague departments benchmark",
@@ -1771,7 +1771,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-21T22:08:09.081Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "TechMeetup #45: Product & Business",
@@ -1794,7 +1794,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-11-26T18:56:53.331Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Trustworthy AI in Customer Service",
@@ -1814,7 +1814,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
@@ -1834,7 +1834,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Twoja twierdza wiedzy dla AI 🔔",
@@ -1854,7 +1854,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T05:51:29.052Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Claude Code, Playwright i agenty AI w codziennej pracy testera 🎤",
@@ -1874,7 +1874,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Od kosztu defektu do ROI agentów AI: Jak rozmawiać o jakości w 2027 roku? 🎤",
@@ -1894,7 +1894,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Od testera do AI-native: jak rozwijać kompetencje QA w erze Agentów AI 🎟️",
@@ -1914,7 +1914,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T05:51:29.052Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "[BEZPŁATNIE] Szybka i tania klasyfikacja AI z wykorzystaniem modelu Jev",
@@ -1934,7 +1934,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "AI w ofertach, mailach i dokumentach – warsztat bez programowania",
@@ -1942,10 +1942,10 @@
    "online": true,
    "hybrid": false,
    "type": "meetup",
-   "url": "https://www.meetup.com/stacja-it-krakow/events/317479194/",
-   "organizer": "Stacja IT Kraków",
+   "url": "https://www.meetup.com/stacja-it-wroclaw/events/317479195/",
+   "organizer": "Stacja IT Wrocław",
    "description": "🟢 Obowiązkowa rejestracja i zakup biletów: https://stacja.it/produkt/ai-w-ofertach-mailach-i-dokumentach-warsztat-bez-programowania/ 🟢 Warsztat wieczorny w godz. 17:00-20:00 (3 h) 🟢 W firmie mnóstwo czasu schodzi na odpisywanie na zapytania, oferty i papiery. Z AI da się to robić dużo szybciej. Trzeba mu tylko dać dobre dane i przeczytać, co napisało, zanim wyślesz to klientowi. Na warsztacie bierzesz przykładowe…",
-   "image": "https://secure.meetupstatic.com/photos/event/3/3/6/2/highres_537193154.jpeg",
+   "image": "https://secure.meetupstatic.com/photos/event/3/3/6/5/highres_537193157.jpeg",
    "price": {
     "free": true
    },
@@ -1954,7 +1954,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-20T17:43:09.172Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines",
@@ -1974,7 +1974,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "AI Makers / 02 — Product Strategy in a World of AI Labs",
@@ -1998,7 +1998,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "XMAS AI Battle",
@@ -2023,7 +2023,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -2064,7 +2064,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
+  },
+  {
+   "title": "AI Now Polska Webinar #8",
+   "start": "2026-12-15T11:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "webinář",
+   "url": "https://www.meetup.com/ainow-polska/events/317353653/",
+   "organizer": "AI Now Polska",
+   "description": "AI Now Polska Webinar 8 Data: 15 grudnia 2026 Godzina: 11:00 - 12:45 Miejsce: Online (ClickMeeting) Koszt: Bezpłatne (wymagana rejestracja) Q&A: po każdej prelekcji 🕒 Agenda spotkania: 11:00 11:05 \\| Intro 11:05 11:40 \\| Prelekcja \\1: “Historia Verbalu od 0 do 5000 użytkowników i 90 narzędzi szkoleniowych w 5 miesięcy“ Marcin Żmigrodzki 11:40 12:00 \\| Lightning Talk: “AI pisze kod\\. Tylko kto to ogarnia?” Ola…",
+   "image": "https://secure.meetupstatic.com/photos/event/e/9/e/f/highres_537059887.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "6b77a7b19f",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-04T17:53:06.547Z",
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "Shipping Reliable LLMs and the Rise of AI Engineering",
@@ -2084,7 +2104,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -2124,7 +2144,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2145,7 +2165,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2223,7 +2243,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2340,7 +2360,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-04T08:16:36.854Z"
+   "lastSeen": "2026-12-04T17:53:06.547Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
