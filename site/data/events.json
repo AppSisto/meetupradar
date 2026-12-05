@@ -1,22 +1,28 @@
 {
- "updatedAt": "2026-12-04T17:53:06.547Z",
+ "updatedAt": "2026-12-05T14:13:35.393Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 134
+   "count": 137
   },
   {
    "name": "Luma",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "name": "Eventbrite",
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
+  },
+  {
+   "name": "AI hledání",
+   "ok": false,
+   "count": 0,
+   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChiicLWEQqzTGhmKPatJb\"}"
   }
  ],
  "events": [
@@ -1718,6 +1724,26 @@
    "lastSeen": "2026-11-11T12:39:03.678Z"
   },
   {
+   "title": "Drive AI Transformation with Psychological Safety",
+   "start": "2026-12-08T18:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/baig-academy-of-ai/events/317590861/",
+   "organizer": "Baig Academy of AI",
+   "description": "What you'll learn Diagnose why employees hide AI use Understand why 50% of workers keep AI use secret and how fear of looking incompetent drives this. Spot hidden cultural signals Identify how unclear rules and lack of team safety push employees toward unsafe AI tools. Lead with vulnerability Examine why leaders fear showing vulnerability around AI and how this triggers team secrecy. Implement a 30-day action plan…",
+   "image": "https://secure.meetupstatic.com/photos/event/1/f/b/5/highres_537308117.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "d61a57f6a7",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-05T14:13:35.393Z",
+   "lastSeen": "2026-12-05T14:13:35.393Z"
+  },
+  {
    "title": "Psychological Safety & AI Leadership",
    "start": "2026-12-08T18:00:00+01:00",
    "online": true,
@@ -1771,7 +1797,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-21T22:08:09.081Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "TechMeetup #45: Product & Business",
@@ -1794,7 +1820,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-11-26T18:56:53.331Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "Trustworthy AI in Customer Service",
@@ -1814,7 +1840,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
@@ -1834,7 +1860,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
+  },
+  {
+   "title": "AI-DLC i Korporacje - Czyli co z tego żę AI jest szybkie jak procesy są wolne👉",
+   "start": "2026-12-10T11:30:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/wydarzenia_it/events/317701595/",
+   "organizer": "Wydarzenia IT",
+   "description": "👉 Bilety bezpłatne: https://testersummit.pl/ 📣 Zapraszamy na prezentację Maciej Wyrodek pt. \"AI-DLC i Korporacje - Czyli co z tego żę AI jest szybkie jak procesy są wolne\", która odbędzie się podczas konferencji Tester Summit 2026 (online) w dniu 10.12.2026. ⏱ Nie zwlekajcie ⏳ i zarejestrujcie się teraz! 👉 Bilety bezpłatne: https://testersummit.pl/",
+   "image": "https://secure.meetupstatic.com/photos/event/e/8/f/8/highres_537419640.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "2209b23de7",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-05T14:13:35.393Z",
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "Twoja twierdza wiedzy dla AI 🔔",
@@ -1854,7 +1900,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T05:51:29.052Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "Claude Code, Playwright i agenty AI w codziennej pracy testera 🎤",
@@ -1874,7 +1920,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "Od kosztu defektu do ROI agentów AI: Jak rozmawiać o jakości w 2027 roku? 🎤",
@@ -1894,7 +1940,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "Od testera do AI-native: jak rozwijać kompetencje QA w erze Agentów AI 🎟️",
@@ -1914,7 +1960,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T05:51:29.052Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "[BEZPŁATNIE] Szybka i tania klasyfikacja AI z wykorzystaniem modelu Jev",
@@ -1934,7 +1980,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "AI w ofertach, mailach i dokumentach – warsztat bez programowania",
@@ -1954,7 +2000,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-20T17:43:09.172Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines",
@@ -1962,10 +2008,10 @@
    "online": true,
    "hybrid": false,
    "type": "meetup",
-   "url": "https://www.meetup.com/lfdt-austria/events/317272348/",
-   "organizer": "LFDT Austria",
+   "url": "https://www.meetup.com/lfdt-czechia/events/317272311/",
+   "organizer": "LFDT Czechia",
    "description": "ThunderID (https://github.com/thunder-id) is an open source identity and access management project, hosted by LF Decentralized Trust as an incubation project. It is built from scratch in Go and treats humans, AI agents, and machines as first-class identities. In this meetup, we will introduce the motivation behind ThunderID, including why it was built from scratch rather than extending existing IAM stacks. We will…",
-   "image": "https://secure.meetupstatic.com/photos/event/5/a/2/c/highres_536963084.jpeg",
+   "image": "https://secure.meetupstatic.com/photos/event/5/a/0/4/highres_536963044.jpeg",
    "price": {
     "free": true
    },
@@ -1974,7 +2020,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "AI Makers / 02 — Product Strategy in a World of AI Labs",
@@ -1992,13 +2038,13 @@
    "price": {
     "free": true
    },
-   "soldOut": false,
+   "soldOut": true,
    "source": "Luma",
    "id": "2d492de7bb",
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "XMAS AI Battle",
@@ -2023,7 +2069,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -2064,7 +2110,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "AI Now Polska Webinar #8",
@@ -2084,7 +2130,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T17:53:06.547Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "Shipping Reliable LLMs and the Rise of AI Engineering",
@@ -2104,7 +2150,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -2144,7 +2190,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2165,7 +2211,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2243,7 +2289,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2360,7 +2406,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-04T17:53:06.547Z"
+   "lastSeen": "2026-12-05T14:13:35.393Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
