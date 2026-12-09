@@ -1,22 +1,28 @@
 {
- "updatedAt": "2026-12-08T21:17:59.885Z",
+ "updatedAt": "2026-12-09T18:51:34.127Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 142
+   "count": 133
   },
   {
    "name": "Luma",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "Eventbrite",
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
+  },
+  {
+   "name": "AI hledání",
+   "ok": false,
+   "count": 0,
+   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chrf3WV25NxEd2Zm1iR2X\"}"
   }
  ],
  "events": [
@@ -1814,7 +1820,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-11-26T18:56:53.331Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Trustworthy AI in Customer Service",
@@ -1834,7 +1840,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
@@ -1854,7 +1860,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "AI-DLC i Korporacje - Czyli co z tego żę AI jest szybkie jak procesy są wolne👉",
@@ -1874,7 +1880,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-05T14:13:35.393Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Twoja twierdza wiedzy dla AI 🔔",
@@ -1894,7 +1900,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T05:51:29.052Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Claude Code, Playwright i agenty AI w codziennej pracy testera 🎤",
@@ -1914,7 +1920,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Od kosztu defektu do ROI agentów AI: Jak rozmawiać o jakości w 2027 roku? 🎤",
@@ -1934,7 +1940,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Od testera do AI-native: jak rozwijać kompetencje QA w erze Agentów AI 🎟️",
@@ -1954,7 +1960,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T05:51:29.052Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "[BEZPŁATNIE] Szybka i tania klasyfikacja AI z wykorzystaniem modelu Jev",
@@ -1974,7 +1980,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "[ODWOŁANE] AI w ofertach, mailach i dokumentach",
@@ -1994,7 +2000,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "AI w ofertach, mailach i dokumentach – warsztat bez programowania",
@@ -2034,7 +2040,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "AI Makers / 02 — Product Strategy in a World of AI Labs",
@@ -2052,13 +2058,13 @@
    "price": {
     "free": true
    },
-   "soldOut": true,
+   "soldOut": false,
    "source": "Luma",
    "id": "2d492de7bb",
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Deep Dive into Databricks AI Tools for AI-Assisted Databricks Development",
@@ -2078,7 +2084,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-07T22:43:24.047Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "XMAS AI Battle",
@@ -2103,7 +2109,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -2144,7 +2150,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "AI Now Polska Webinar #8",
@@ -2184,7 +2190,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -2224,7 +2230,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Prague | Claude Meetup",
@@ -2248,7 +2254,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Is AI Reading Your CV? Recruiters Answer.",
@@ -2268,7 +2274,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Prague Pyvo #182: Python Under a Blanket of AI and Christmas Traditions",
@@ -2291,7 +2297,27 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-08T16:34:06.214Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
+  },
+  {
+   "title": "The Mid-Call Switch: Synthetic Voice Detection and Routing for Voice AI",
+   "start": "2026-12-16T19:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/berlin-data-science-odsc/events/317565541/",
+   "organizer": "ODSC AI Berlin",
+   "description": "​JOINING LINK: https://streamyard.com/watch/PStkgu9KY5h9 What happens when a caller starts with a real voice, and switches to a synthetic one halfway through the conversation? ​Synthetic voices are already part of production audio, from fraudsters using cloned voices to legitimate AI agents calling on someone’s behalf. Blocking them all isn’t practical. Your voice pipeline needs to detect synthetic speech and decide…",
+   "image": "https://secure.meetupstatic.com/photos/event/e/5/c/6/highres_537298822.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "769abca15c",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-09T18:51:34.127Z",
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2312,7 +2338,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2390,7 +2416,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2413,6 +2439,29 @@
    "region": "cz",
    "firstSeen": "2026-11-14T12:05:07.547Z",
    "lastSeen": "2026-11-14T12:05:07.547Z"
+  },
+  {
+   "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
+   "start": "2027-01-19T18:00:00+01:00",
+   "online": false,
+   "hybrid": false,
+   "city": "Brno",
+   "venue": "SolarWinds",
+   "address": "6, Holandská 873, 639 00 Brno-střed, Czechia",
+   "type": "meetup",
+   "url": "https://www.meetup.com/asociace-ux/events/317746482/",
+   "organizer": "Asociace UX",
+   "description": "Talk & Workshop What if users didn't have to manage every step? No clicking through filters, scanning tables or triggering each action, because the agent already handled it. That doesn't mean the interface disappears. It means the journey changes. Elham has been designing for Joule Work since early 2026. She works on rethinking user flows when an agent takes on part of the work. In this session, she'll explore how…",
+   "image": "https://secure.meetupstatic.com/photos/event/a/e/6/highres_537482790.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "3cdacee12d",
+   "allDay": false,
+   "region": "cz",
+   "firstSeen": "2026-12-09T18:51:34.127Z",
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2507,7 +2556,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-08T21:17:59.885Z"
+   "lastSeen": "2026-12-09T18:51:34.127Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
