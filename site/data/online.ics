@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:347878e8ce@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261211
 SUMMARY:PyData Global 2026
@@ -21,56 +21,8 @@ DESCRIPTION:Dvoudenní virtuální komunitní konference pro datové věd
 URL:https://pydata.org/global2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:75dae7633e@meetupradar
-DTSTAMP:20261210T000000Z
-DTSTART:20261209T100000Z
-DTEND:20261209T120000Z
-SUMMARY:From Zero to Your First AI-Generated GTM Setup: AI 101 || FREE Tr
- aining
-LOCATION:Online
-DESCRIPTION:REGISTRATION at https://analytics-pioneers.com/community-trai
- nings Topics: Exploring ways to use AI with Google Tag Manager Security 
- and privacy considerations when using AI to set up tagging Effective wor
- kflows and best practices Key learnings and limitations Trainer: Sebasti
- an Bartmann with Marcus Stade & Patrick Mohr The training is live and wi
- ll be held in English. It is not recorded. SIGN UP Please register for
- …\n\nhttps://www.meetup.com/analytics-pioneers-prague/events/317393665
- /
-URL:https://www.meetup.com/analytics-pioneers-prague/events/317393665/
-END:VEVENT
-BEGIN:VEVENT
-UID:77aae14939@meetupradar
-DTSTAMP:20261210T000000Z
-DTSTART:20261209T170000Z
-DTEND:20261209T190000Z
-SUMMARY:Trustworthy AI in Customer Service
-LOCATION:Online
-DESCRIPTION:Join us for an online session where Danilo Labanca will prese
- nt how Magenta uses Trustworthy AI in Customer Service at Magenta. Danil
- o works as a Data Scientist in the AI Center of Expertise. WE are lookin
- g forward seeing you!\n\nhttps://www.meetup.com/women-in-ai-austria/even
- ts/317607656/
-URL:https://www.meetup.com/women-in-ai-austria/events/317607656/
-END:VEVENT
-BEGIN:VEVENT
-UID:c874bf84b3@meetupradar
-DTSTAMP:20261210T000000Z
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-SUMMARY:AI Webinar (Diagrid and AWS) - Durable Execution for Agents
-LOCATION:Online
-DESCRIPTION:Important: Register on the event website to receive the joini
- ng link. (rsvp on meetup will NOT receive anything). This is virtual eve
- nt for our AI global community\, please double-check your local time. Ca
- n't make it live? Register anyway to receive the webinar recording. Welc
- ome to the AI Deep Dive Series (Virtual) with Diagrid and AWS. Join us f
- or deep dive tech talks on AI\, GenAI\, LLMs\, Agentic AI\, hands-on…\
- n\nhttps://www.meetup.com/vienna-ai/events/317414179/
-URL:https://www.meetup.com/vienna-ai/events/317414179/
-END:VEVENT
-BEGIN:VEVENT
 UID:2209b23de7@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T103000Z
 DTEND:20261210T123000Z
 SUMMARY:AI-DLC i Korporacje - Czyli co z tego żę AI jest szybkie jak pr
@@ -87,7 +39,7 @@ URL:https://www.meetup.com/wydarzenia_it/events/317701595/
 END:VEVENT
 BEGIN:VEVENT
 UID:dcb1759624@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T103000Z
 DTEND:20261210T123000Z
 SUMMARY:Twoja twierdza wiedzy dla AI 🔔
@@ -103,7 +55,7 @@ URL:https://www.meetup.com/wydarzenia_it/events/317692180/
 END:VEVENT
 BEGIN:VEVENT
 UID:0363adb090@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T120000Z
 DTEND:20261210T140000Z
 SUMMARY:Claude Code\, Playwright i agenty AI w codziennej pracy testera 
@@ -120,7 +72,7 @@ URL:https://www.meetup.com/wydarzenia_it/events/317607101/
 END:VEVENT
 BEGIN:VEVENT
 UID:675665fde9@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T133000Z
 DTEND:20261210T153000Z
 SUMMARY:Od kosztu defektu do ROI agentów AI: Jak rozmawiać o jakości w
@@ -137,7 +89,7 @@ URL:https://www.meetup.com/wydarzenia_it/events/317607320/
 END:VEVENT
 BEGIN:VEVENT
 UID:ceab512581@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T150000Z
 DTEND:20261210T170000Z
 SUMMARY:Od testera do AI-native: jak rozwijać kompetencje QA w erze Agen
@@ -154,7 +106,7 @@ URL:https://www.meetup.com/cloudanddatameetup/events/317692240/
 END:VEVENT
 BEGIN:VEVENT
 UID:39d421c8b3@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T160000Z
 DTEND:20261210T180000Z
 SUMMARY:[BEZPŁATNIE] Szybka i tania klasyfikacja AI z wykorzystaniem mod
@@ -172,7 +124,7 @@ URL:https://www.meetup.com/stacja-it-krakow/events/317267984/
 END:VEVENT
 BEGIN:VEVENT
 UID:2980c16ae7@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T160000Z
 DTEND:20261210T180000Z
 SUMMARY:[ODWOŁANE] AI w ofertach\, mailach i dokumentach
@@ -189,7 +141,7 @@ URL:https://www.meetup.com/stacja-it-krakow/events/317479194/
 END:VEVENT
 BEGIN:VEVENT
 UID:65fd37a113@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T160000Z
 DTEND:20261210T180000Z
 SUMMARY:AI w ofertach\, mailach i dokumentach – warsztat bez programowa
@@ -207,7 +159,7 @@ URL:https://www.meetup.com/stacja-it-krakow/events/317479194/
 END:VEVENT
 BEGIN:VEVENT
 UID:8457852bcf@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T160000Z
 DTEND:20261210T180000Z
 SUMMARY:Introducing ThunderID: Open Source Identity for Humans\, AI Agent
@@ -224,7 +176,7 @@ URL:https://www.meetup.com/lfdt-czechia/events/317272311/
 END:VEVENT
 BEGIN:VEVENT
 UID:822c096313@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T170000Z
 DTEND:20261210T190000Z
 SUMMARY:Build a multi-agent workflow in Claude Cowork
@@ -240,7 +192,7 @@ URL:https://www.meetup.com/baig-academy-of-ai/events/317577839/
 END:VEVENT
 BEGIN:VEVENT
 UID:99c2b30733@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261210T170000Z
 DTEND:20261210T190000Z
 SUMMARY:Deep Dive into Databricks AI Tools for AI-Assisted Databricks Dev
@@ -257,8 +209,27 @@ DESCRIPTION:Przyjrzyjmy się databricks/databricks-agent-skills jako pods
 URL:https://www.meetup.com/warsaw-ai-engineering/events/317740407/
 END:VEVENT
 BEGIN:VEVENT
+UID:2009208e4a@meetupradar
+DTSTAMP:20261210T204700Z
+DTSTART:20261214T160000Z
+DTEND:20261214T180000Z
+SUMMARY:Get Your Evenings Back: Let AI Handle Email\, Notes and To-Dos [O
+ NLINE]
+LOCATION:Online
+DESCRIPTION:Monisha shows Berlin owners where the hours in a busy week re
+ ally go\, and how to hand the repetitive part to Claude so you get about
+  10 of them back. What we'll cover: • Find the 10 hours a week that go
+  to email\, scheduling and admin • Set up Claude to draft replies\, su
+ mmaries and follow-ups for you • Build a simple weekly routine: plan M
+ onday\, review Friday • Leave with three tasks you can hand off the sa
+ me day…\n\nhttps://www.meetup.com/berlin-ai-startup-founders-club/even
+ ts/317707322/
+URL:https://www.meetup.com/berlin-ai-startup-founders-club/events/3177073
+ 22/
+END:VEVENT
+BEGIN:VEVENT
 UID:eed363160d@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261215T090000Z
 DTEND:20261215T110000Z
 SUMMARY:Building Local and Serverless LLM Agents: airhacks.live
@@ -274,7 +245,7 @@ URL:https://www.meetup.com/airhacks/events/315455965/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b77a7b19f@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261215T100000Z
 DTEND:20261215T120000Z
 SUMMARY:AI Now Polska Webinar #8
@@ -291,7 +262,7 @@ URL:https://www.meetup.com/ainow-polska/events/317353653/
 END:VEVENT
 BEGIN:VEVENT
 UID:9932e45679@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261215T140000Z
 DTEND:20261215T160000Z
 SUMMARY:Shipping Reliable LLMs and the Rise of AI Engineering
@@ -307,7 +278,7 @@ URL:https://www.meetup.com/berlin-datatalks-club/events/317267322/
 END:VEVENT
 BEGIN:VEVENT
 UID:645413aeef@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261215T153000Z
 DTEND:20261215T173000Z
 SUMMARY:AI Engineering for Experienced Developers: How to Build Apps on T
@@ -324,7 +295,7 @@ URL:https://www.meetup.com/berlin-datatalks-club/events/317427758/
 END:VEVENT
 BEGIN:VEVENT
 UID:5d4eb4d2dd@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261215T160000Z
 DTEND:20261215T180000Z
 SUMMARY:GenAI Community – Codeforce Christmas Special 🎄 (Virtual)
@@ -339,8 +310,24 @@ DESCRIPTION:The Codeforce Christmas Special: Small Gifts\, Big Brains!
 URL:https://www.meetup.com/ai-austria/events/317466681/
 END:VEVENT
 BEGIN:VEVENT
+UID:b07df80deb@meetupradar
+DTSTAMP:20261210T204700Z
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
+SUMMARY:Giving AI Agents Reliable Access to the Web
+LOCATION:Online
+DESCRIPTION:Giving AI Agents Reliable Access to the Web with Julien Khale
+ ghy How AI Agents Use Live Web and Search Data\, with Julien Khaleghy Ju
+ lien Khaleghy\, founder and CEO of SerpApi\, talks about giving AI agent
+ s reliable access to the web. We will cover: From scraping image dataset
+ s to web data infrastructure Web and search data as tools and context fo
+ r AI agents Search\, discover\, extract: turning pages into agent-ready
+ …\n\nhttps://www.meetup.com/berlin-datatalks-club/events/317528764/
+URL:https://www.meetup.com/berlin-datatalks-club/events/317528764/
+END:VEVENT
+BEGIN:VEVENT
 UID:a26050a37e@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
 SUMMARY:Is AI Reading Your CV? Recruiters Answer.
@@ -356,8 +343,42 @@ DESCRIPTION:IMPORTANT! Please register on Luma page https://luma.com/gvev
 URL:https://www.meetup.com/projector-global-community/events/317736462/
 END:VEVENT
 BEGIN:VEVENT
+UID:640339302e@meetupradar
+DTSTAMP:20261210T204700Z
+DTSTART:20261216T160000Z
+DTEND:20261216T180000Z
+SUMMARY:Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet
+LOCATION:Online
+DESCRIPTION:Join the global gathering of AI builders\, researchers\, and 
+ enthusiasts pushing the boundaries of agentic systems and multimodal int
+ elligence. Connect every month for organic networking\, 1-on-1 video cha
+ ts\, and powerful peer-to-peer exchanges across a flexible\, open chat-b
+ ased platform. Watch how it works: https://youtu.be/trmf6Gqs6FM What Is 
+ the Agentic AI Multimodal MonthlyMixer? The Agentic AI Multimodal…\n\n
+ https://www.meetup.com/ac-muc/events/317594947/
+URL:https://www.meetup.com/ac-muc/events/317594947/
+END:VEVENT
+BEGIN:VEVENT
+UID:a10186ec3b@meetupradar
+DTSTAMP:20261210T204700Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:Platform engineering in 2026: What changed\, AI agents\, and what
+  comes next
+LOCATION:Online
+DESCRIPTION:In 2025\, nearly every platform engineer used AI\, but few sa
+ w a return. In 2026 that changed. With the State of AI in Platform Engin
+ eering Volume 2\, the four levels of agentic development\, and the State
+  of Platform Engineering Volume 4\, the data is in. Agents now open pull
+  requests in nearly a third of organizations\, yet only 8% report a majo
+ r return. We explore what happened and what to expect in 2027. We break
+ …\n\nhttps://www.meetup.com/platform-engineers-poland/events/317554386
+ /
+URL:https://www.meetup.com/platform-engineers-poland/events/317554386/
+END:VEVENT
+BEGIN:VEVENT
 UID:769abca15c@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:The Mid-Call Switch: Synthetic Voice Detection and Routing for Vo
@@ -375,7 +396,7 @@ URL:https://www.meetup.com/berlin-data-science-odsc/events/317565541/
 END:VEVENT
 BEGIN:VEVENT
 UID:8194a6f348@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261217T090000Z
 DTEND:20261217T110000Z
 SUMMARY:LLM-Assisted Legacy System Migration to Modern Java: airhacks.liv
@@ -392,7 +413,7 @@ URL:https://www.meetup.com/airhacks/events/315526943/
 END:VEVENT
 BEGIN:VEVENT
 UID:94832da4e6@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Discovery – AI/ML in 5G (AI for Good)
@@ -404,7 +425,7 @@ URL:https://aiforgood.itu.int/eventcat/webinar/
 END:VEVENT
 BEGIN:VEVENT
 UID:0033346be9@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Umělá inteligence pro začátečníky a běžné uživatele (we
@@ -418,7 +439,7 @@ URL:https://www.integracentrum.cz/skoleni/webinare/umela-inteligence
 END:VEVENT
 BEGIN:VEVENT
 UID:5c36e3b4fd@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261221T160000Z
 DTEND:20261221T180000Z
 SUMMARY:Start 2027 with an AI Assistant: One-Hour Setup for Owners [ONLIN
@@ -437,7 +458,7 @@ URL:https://www.meetup.com/berlin-ai-startup-founders-club/events/3177073
 END:VEVENT
 BEGIN:VEVENT
 UID:3a9721d6bf@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
 SUMMARY:Local AI Is 'a Curiosity at Best'. We Make It Read Invoices in Mi
@@ -454,7 +475,7 @@ URL:https://www.meetup.com/jug-oberpfalz/events/317557062/
 END:VEVENT
 BEGIN:VEVENT
 UID:b798008804@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20270128T090000Z
 DTEND:20270128T110000Z
 SUMMARY:AI Is Accelerating Software Delivery — But Who Is Governing It?
@@ -470,7 +491,7 @@ URL:https://www.meetup.com/codenow/events/317479218/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f9655cafc@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270220
 SUMMARY:HUMAN – Global AI & HR Conference 2027
@@ -483,7 +504,7 @@ URL:https://www.mentessa.com/event/human-conference-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:023d2c78cd@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270224
 SUMMARY:AAAI-27 – AAAI Conference on Artificial Intelligence
@@ -496,7 +517,7 @@ URL:https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/
 END:VEVENT
 BEGIN:VEVENT
 UID:df31017f25@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20270227T170000Z
 DTEND:20270228T000000Z
 SUMMARY:Hack-Nation Global AI Hackathon 8
@@ -508,7 +529,7 @@ URL:https://hack-nation.ai/start
 END:VEVENT
 BEGIN:VEVENT
 UID:2a17a55c43@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART:20270330T160000Z
 DTEND:20270331T220000Z
 SUMMARY:Agentic AI Conference 2027
@@ -521,7 +542,7 @@ URL:https://datasciencedojo.com/agentic-ai-conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:4fb9a52651@meetupradar
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261210T204700Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270513
 SUMMARY:ODSC AI East 2027 Virtual

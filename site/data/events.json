@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-09T23:59:43.389Z",
+ "updatedAt": "2026-12-10T20:46:17.400Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 133
+   "count": 128
   },
   {
    "name": "Luma",
@@ -17,6 +17,12 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
+  },
+  {
+   "name": "AI hledání",
+   "ok": false,
+   "count": 0,
+   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChthbkJMAD32yAD92sPPR\"}"
   }
  ],
  "events": [
@@ -2101,6 +2107,26 @@
    "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
+   "title": "Get Your Evenings Back: Let AI Handle Email, Notes and To-Dos [ONLINE]",
+   "start": "2026-12-14T17:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/berlin-ai-startup-founders-club/events/317707322/",
+   "organizer": "Berlin AI & Startup Founders Club",
+   "description": "Monisha shows Berlin owners where the hours in a busy week really go, and how to hand the repetitive part to Claude so you get about 10 of them back. What we'll cover: • Find the 10 hours a week that go to email, scheduling and admin • Set up Claude to draft replies, summaries and follow-ups for you • Build a simple weekly routine: plan Monday, review Friday • Leave with three tasks you can hand off the same day…",
+   "image": "https://secure.meetupstatic.com/photos/event/f/6/3/highres_537423939.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "2009208e4a",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-10T20:46:17.400Z",
+   "lastSeen": "2026-12-10T20:46:17.400Z"
+  },
+  {
    "title": "XMAS AI Battle",
    "start": "2026-12-14T16:00:00.000Z",
    "end": "2026-12-14T21:00:00.000Z",
@@ -2123,7 +2149,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -2164,7 +2190,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "AI Now Polska Webinar #8",
@@ -2184,7 +2210,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T17:53:06.547Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "Shipping Reliable LLMs and the Rise of AI Engineering",
@@ -2204,7 +2230,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -2244,7 +2270,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "Prague | Claude Meetup",
@@ -2268,7 +2294,50 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
+  },
+  {
+   "title": "Talk .NET with .NET Team: December 2026 Edition with Gerald Versluis",
+   "start": "2026-12-15T17:30:00+01:00",
+   "online": false,
+   "hybrid": false,
+   "city": "Praha",
+   "venue": "Microsoft CZ",
+   "address": "Vyskočilova street 1561/4a, budova Delta,",
+   "type": "meetup",
+   "url": "https://www.meetup.com/microsoft-events-in-prague/events/317772293/",
+   "organizer": "Microsoft Events in Prague",
+   "description": "After an amazing Update Conference Prague and another exciting .NET Conf, we realized one thing: we simply haven't had enough of .NET this year! 🚀So, let's wrap up 2026 properly - with a very special, festive December edition of our Talk .NET with .NET Team meetup series! 🎄 And when we say special, we really mean it. We're beyond excited to welcome a true .NET superstar, Gerald Versluis, joining us IN PERSON at…",
+   "image": "https://secure.meetupstatic.com/photos/event/6/f/8/3/highres_537508547.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "4c106d5431",
+   "allDay": false,
+   "region": "praha",
+   "firstSeen": "2026-12-10T20:46:17.400Z",
+   "lastSeen": "2026-12-10T20:46:17.400Z"
+  },
+  {
+   "title": "Giving AI Agents Reliable Access to the Web",
+   "start": "2026-12-15T18:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/berlin-datatalks-club/events/317528764/",
+   "organizer": "Berlin DataTalksClub Group",
+   "description": "Giving AI Agents Reliable Access to the Web with Julien Khaleghy How AI Agents Use Live Web and Search Data, with Julien Khaleghy Julien Khaleghy, founder and CEO of SerpApi, talks about giving AI agents reliable access to the web. We will cover: From scraping image datasets to web data infrastructure Web and search data as tools and context for AI agents Search, discover, extract: turning pages into agent-ready…",
+   "image": "https://secure.meetupstatic.com/photos/event/d/f/2/7/highres_537237127.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "b07df80deb",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-10T20:46:17.400Z",
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "Is AI Reading Your CV? Recruiters Answer.",
@@ -2288,7 +2357,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
+  },
+  {
+   "title": "Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet",
+   "start": "2026-12-16T17:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/ac-muc/events/317594947/",
+   "organizer": "Analytics.Club Munich",
+   "description": "Join the global gathering of AI builders, researchers, and enthusiasts pushing the boundaries of agentic systems and multimodal intelligence. Connect every month for organic networking, 1-on-1 video chats, and powerful peer-to-peer exchanges across a flexible, open chat-based platform. Watch how it works: https://youtu.be/trmf6Gqs6FM What Is the Agentic AI Multimodal MonthlyMixer? The Agentic AI Multimodal…",
+   "image": "https://secure.meetupstatic.com/photos/event/d/4/7/6/highres_528234390.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "640339302e",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-10T20:46:17.400Z",
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "Prague Pyvo #182: Python Under a Blanket of AI and Christmas Traditions",
@@ -2311,7 +2400,26 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-08T16:34:06.214Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
+  },
+  {
+   "title": "Platform engineering in 2026: What changed, AI agents, and what comes next",
+   "start": "2026-12-16T19:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/platform-engineers-poland/events/317554386/",
+   "organizer": "Platform Engineers Poland",
+   "description": "In 2025, nearly every platform engineer used AI, but few saw a return. In 2026 that changed. With the State of AI in Platform Engineering Volume 2, the four levels of agentic development, and the State of Platform Engineering Volume 4, the data is in. Agents now open pull requests in nearly a third of organizations, yet only 8% report a major return. We explore what happened and what to expect in 2027. We break…",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "a10186ec3b",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-10T20:46:17.400Z",
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "The Mid-Call Switch: Synthetic Voice Detection and Routing for Voice AI",
@@ -2331,7 +2439,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2352,7 +2460,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2430,7 +2538,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-09T23:59:43.389Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "Local AI Is 'a Curiosity at Best'. We Make It Read Invoices in Micronaut ",
@@ -2450,7 +2558,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2495,7 +2603,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2590,7 +2698,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-09T23:59:43.389Z"
+   "lastSeen": "2026-12-10T20:46:17.400Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
