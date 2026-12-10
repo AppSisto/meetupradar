@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:51:34.127Z",
+ "updatedAt": "2026-12-09T23:59:43.389Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
@@ -10,19 +10,13 @@
   {
    "name": "Luma",
    "ok": true,
-   "count": 10
+   "count": 7
   },
   {
    "name": "Eventbrite",
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chrf3WV25NxEd2Zm1iR2X\"}"
   }
  ],
  "events": [
@@ -1880,7 +1874,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-05T14:13:35.393Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Twoja twierdza wiedzy dla AI 🔔",
@@ -1900,7 +1894,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T05:51:29.052Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Claude Code, Playwright i agenty AI w codziennej pracy testera 🎤",
@@ -1920,7 +1914,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Od kosztu defektu do ROI agentów AI: Jak rozmawiać o jakości w 2027 roku? 🎤",
@@ -1940,18 +1934,18 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-27T18:49:49.643Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
-   "title": "Od testera do AI-native: jak rozwijać kompetencje QA w erze Agentów AI 🎟️",
+   "title": "Od testera do AI-native: jak rozwijać kompetencje QA w erze Agentów AI 🎉",
    "start": "2026-12-10T16:00:00+01:00",
    "online": true,
    "hybrid": false,
    "type": "meetup",
-   "url": "https://www.meetup.com/wydarzenia_it/events/317692236/",
-   "organizer": "Wydarzenia IT",
+   "url": "https://www.meetup.com/cloudanddatameetup/events/317692240/",
+   "organizer": "Cloud and Data Meetup Poland | AI Stage Poland",
    "description": "👉 Bilety bezpłatne: https://testersummit.pl/ 📣 Zapraszamy na prezentację Radosław Wasik pt. \"Od testera do AI-native: jak rozwijać kompetencje QA w erze Agentów AI\", która odbędzie się podczas konferencji Tester Summit 2026 (online) w dniu 10.12.2026. ⏱ Nie zwlekajcie ⏳ i zarejestrujcie się teraz! 👉 Bilety bezpłatne: https://testersummit.pl/",
-   "image": "https://secure.meetupstatic.com/photos/event/c/d/8/6/highres_537412614.jpeg",
+   "image": "https://secure.meetupstatic.com/photos/event/c/d/5/f/highres_537412575.jpeg",
    "price": {
     "free": true
    },
@@ -1960,7 +1954,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T05:51:29.052Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "[BEZPŁATNIE] Szybka i tania klasyfikacja AI z wykorzystaniem modelu Jev",
@@ -1980,7 +1974,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "[ODWOŁANE] AI w ofertach, mailach i dokumentach",
@@ -2000,7 +1994,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "AI w ofertach, mailach i dokumentach – warsztat bez programowania",
@@ -2040,7 +2034,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-01T23:44:11.395Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "AI Makers / 02 — Product Strategy in a World of AI Labs",
@@ -2064,7 +2058,27 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
+  },
+  {
+   "title": "Build a multi-agent workflow in Claude Cowork",
+   "start": "2026-12-10T18:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/baig-academy-of-ai/events/317577839/",
+   "organizer": "Baig Academy of AI",
+   "description": "What you'll learn Build an orchestrator and three subagents live Set up one orchestrator with three specialist subagents in Claude Cowork, then adapt the setup to your own work. Design an agent team with human approval Map out clear roles, handoffs, and a human review step so nothing goes out without your sign-off. Decide when to use subagents versus skills See when a single agent hits its limit and how subagents…",
+   "image": "https://secure.meetupstatic.com/photos/event/e/3/4/5/highres_537298181.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "822c096313",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-09T23:59:43.389Z",
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Deep Dive into Databricks AI Tools for AI-Assisted Databricks Development",
@@ -2084,7 +2098,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-07T22:43:24.047Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "XMAS AI Battle",
@@ -2109,7 +2123,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -2150,7 +2164,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "AI Now Polska Webinar #8",
@@ -2170,7 +2184,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T17:53:06.547Z",
-   "lastSeen": "2026-12-07T16:52:28.214Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Shipping Reliable LLMs and the Rise of AI Engineering",
@@ -2190,7 +2204,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -2230,7 +2244,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Prague | Claude Meetup",
@@ -2254,7 +2268,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Is AI Reading Your CV? Recruiters Answer.",
@@ -2274,7 +2288,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Prague Pyvo #182: Python Under a Blanket of AI and Christmas Traditions",
@@ -2297,7 +2311,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-08T16:34:06.214Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "The Mid-Call Switch: Synthetic Voice Detection and Routing for Voice AI",
@@ -2317,7 +2331,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2338,7 +2352,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2399,6 +2413,26 @@
    "lastSeen": "2026-11-16T13:32:51.479Z"
   },
   {
+   "title": "Start 2027 with an AI Assistant: One-Hour Setup for Owners [ONLINE]",
+   "start": "2026-12-21T17:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/berlin-ai-startup-founders-club/events/317707365/",
+   "organizer": "Berlin AI & Startup Founders Club",
+   "description": "If you've been meaning to start with AI, start here. Milana walks Berlin business owners through setting up Claude step by step, live, with no jargon. What we'll cover: • Create your Claude account and pick the right plan for you • Set up a project with your business details so answers fit you • Write your first useful prompts: emails, plans and research • Leave with three tasks you can hand to AI every day Format:…",
+   "image": "https://secure.meetupstatic.com/photos/event/f/8/4/highres_537423972.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "5c36e3b4fd",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-09T23:59:43.389Z",
+   "lastSeen": "2026-12-09T23:59:43.389Z"
+  },
+  {
    "title": "Local AI Is 'a Curiosity at Best'. We Make It Read Invoices in Micronaut ",
    "start": "2026-12-23T20:00:00+01:00",
    "online": true,
@@ -2416,7 +2450,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T04:51:13.493Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2461,7 +2495,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2556,7 +2590,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-09T18:51:34.127Z"
+   "lastSeen": "2026-12-09T23:59:43.389Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
