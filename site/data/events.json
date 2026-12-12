@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-11T21:53:03.231Z",
+ "updatedAt": "2026-12-12T02:22:01.115Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 133
+   "count": 142
   },
   {
    "name": "Luma",
@@ -17,12 +17,6 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvgVyEhr8SRC51sWRwi4\"}"
   }
  ],
  "events": [
@@ -2149,7 +2143,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-11-24T15:44:32.171Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Umělá inteligence ve vaší firmě: Dvoudenní praktický workshop ke zvyšování AI kompetencí",
@@ -2190,7 +2184,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-10T22:15:56.881Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "AI Now Polska Webinar #8",
@@ -2210,7 +2204,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-04T17:53:06.547Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Shipping Reliable LLMs and the Rise of AI Engineering",
@@ -2230,7 +2224,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-18T13:50:42.633Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "AI Engineering for Experienced Developers: How to Build Apps on Top of LLMs",
@@ -2250,7 +2244,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-23T21:11:58.908Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "AI Plus a Real Person: The New Way to Delegate [ONLINE]",
@@ -2269,7 +2263,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T21:53:03.231Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "GenAI Community – Codeforce Christmas Special 🎄 (Virtual)",
@@ -2289,7 +2283,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-25T15:29:02.828Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Prague | Claude Meetup",
@@ -2313,7 +2307,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Talk .NET with .NET Team: December 2026 Edition with Gerald Versluis",
@@ -2336,7 +2330,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-10T20:46:17.400Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Giving AI Agents Reliable Access to the Web",
@@ -2356,7 +2350,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-10T20:46:17.400Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Is AI Reading Your CV? Recruiters Answer.",
@@ -2376,7 +2370,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-07T16:52:28.214Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet",
@@ -2396,7 +2390,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-10T20:46:17.400Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Prague Pyvo #182: Python Under a Blanket of AI and Christmas Traditions",
@@ -2419,7 +2413,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-08T16:34:06.214Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Platform engineering in 2026: What changed, AI agents, and what comes next",
@@ -2438,7 +2432,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-10T20:46:17.400Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "The Mid-Call Switch: Synthetic Voice Detection and Routing for Voice AI",
@@ -2458,7 +2452,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2479,7 +2473,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2577,7 +2571,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T21:53:03.231Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Local AI Is 'a Curiosity at Best'. We Make It Read Invoices in Micronaut ",
@@ -2618,7 +2612,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2663,7 +2657,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2758,7 +2752,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-11T21:53:03.231Z"
+   "lastSeen": "2026-12-12T02:22:01.115Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
