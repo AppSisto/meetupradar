@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-16T01:03:04.539Z",
+ "updatedAt": "2026-12-16T04:15:24.150Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 136
+   "count": 142
   },
   {
    "name": "Luma",
@@ -17,12 +17,6 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4WE5X9MKYDMTmq9Hgx8\"}"
   }
  ],
  "events": [
@@ -2396,7 +2390,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-10T20:46:17.400Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "Prague Pyvo #182: Python Under a Blanket of AI and Christmas Traditions",
@@ -2419,7 +2413,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2026-12-08T16:34:06.214Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "Platform engineering in 2026: What changed, AI agents, and what comes next",
@@ -2458,7 +2452,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "LLM-Assisted Legacy System Migration to Modern Java: airhacks.live",
@@ -2479,7 +2473,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-11-14T12:05:07.547Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "prg.ai Minor Industry Talks: Apify",
@@ -2557,7 +2551,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-09T23:59:43.389Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "Build Once, Sell Daily: The AI Funnel for Startup Founders [ONLINE]",
@@ -2618,7 +2612,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2638,7 +2632,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2658,7 +2652,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2678,7 +2672,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2723,7 +2717,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2818,7 +2812,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-16T01:03:04.539Z"
+   "lastSeen": "2026-12-16T04:15:24.150Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
