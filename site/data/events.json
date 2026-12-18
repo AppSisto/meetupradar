@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-18T15:41:42.062Z",
+ "updatedAt": "2026-12-18T21:02:46.007Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 178
+   "count": 176
   },
   {
    "name": "Luma",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "Eventbrite",
@@ -2551,7 +2551,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-09T23:59:43.389Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "Building a Pub Quiz Master with LangChain4j Agentic and Mario Fusco",
@@ -2571,7 +2571,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T21:06:16.842Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "Build Once, Sell Daily: The AI Funnel for Startup Founders [ONLINE]",
@@ -2632,7 +2632,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2652,7 +2652,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2672,7 +2672,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2683,7 +2683,7 @@
    "url": "https://www.meetup.com/ai-leadership/events/316980135/",
    "organizer": "AI Leadership Meetup - München",
    "description": "Wir sind zurück! Nach einer Pause starten wir das AI Leadership Meetup neu, mit geschärftem Fokus und viel Lust auf Austausch. Zum Auftakt wollen wir nicht gleich ein fertiges Programm präsentieren. Wir wollen es gemeinsam mit dir entwickeln. KI verändert Organisationen schneller und tiefgreifender als jede Transformation davor. Viele von uns stecken mittendrin: Sie probieren aus, stoßen an Grenzen, entdecken…",
-   "image": "https://secure.meetupstatic.com/photos/event/6/7/3/6/highres_536606422.jpeg",
+   "image": "https://secure.meetupstatic.com/photos/event/7/6/4/9/highres_537630281.jpeg",
    "price": {
     "free": true
    },
@@ -2692,7 +2692,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2712,7 +2712,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2754,7 +2754,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T15:41:42.062Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2774,7 +2774,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2797,7 +2797,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2892,7 +2892,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-18T15:41:42.062Z"
+   "lastSeen": "2026-12-18T21:02:46.007Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
