@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-20T15:11:20.752Z",
+ "updatedAt": "2026-12-20T20:31:28.989Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 173
+   "count": 150
   },
   {
    "name": "Luma",
@@ -2571,11 +2571,11 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-09T23:59:43.389Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "Building a Pub Quiz Master with LangChain4j Agentic and Mario Fusco",
-   "start": "2026-12-21T20:00:00+01:00",
+   "start": "2026-12-21T19:00:00+01:00",
    "online": true,
    "hybrid": false,
    "type": "meetup",
@@ -2591,7 +2591,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T21:06:16.842Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "Build Once, Sell Daily: The AI Funnel for Startup Founders [ONLINE]",
@@ -2652,7 +2652,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2672,7 +2672,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2692,7 +2692,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2712,7 +2712,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2732,7 +2732,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2774,7 +2774,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T15:41:42.062Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2794,7 +2794,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2817,7 +2817,27 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
+  },
+  {
+   "title": "Women in AI Austria - DSC Edition",
+   "start": "2027-01-19T18:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/women-in-ai-austria/events/317035013/",
+   "organizer": "Women in AI Austria",
+   "description": "Women in AI Austria was proud to be part of a conference that brought together AI builders, researchers, founders, and enterprise leaders from across the DACH region, and even prouder to see three of our community members on stage. For those who weren't able to see the talks live, we have created a special meetup where the speakers will present their keynotes. Agenda 18:00 Welcome 18:15 Keynotes Jana Eder: “Beyond…",
+   "image": "https://secure.meetupstatic.com/photos/event/7/2/5/8/highres_536669272.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "30ec7caac8",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-20T20:31:28.989Z",
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2912,7 +2932,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-20T15:11:20.752Z"
+   "lastSeen": "2026-12-20T20:31:28.989Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
