@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-24T16:20:26.858Z",
+ "updatedAt": "2026-12-24T21:56:05.196Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 162
+   "count": 171
   },
   {
    "name": "Luma",
@@ -2691,7 +2691,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T12:19:35.982Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "Agentic AI for Absolute Beginners (3 live online sessions)",
@@ -2712,7 +2712,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2732,7 +2732,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2752,7 +2752,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2772,7 +2772,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2792,7 +2792,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2834,7 +2834,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T15:41:42.062Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
+  },
+  {
+   "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
+   "start": "2027-01-13T18:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317750306/",
+   "organizer": "München AI, Machine Learning and Computer Vision Meetup",
+   "description": "Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. This session looks at how robots are learning to take on many jobs, and what the field can learn from robots already doing one job well. Date, Time and Location Jan 13, 2027 9:00 AM - 11:00 AM PST Online. Register for the Zoom! The Robot Hit Its Target and the Line Still Came In Short: What Decides Whether a Picking…",
+   "image": "https://secure.meetupstatic.com/photos/event/2/b/a/1/highres_537491169.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "7e7ab974f2",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-24T21:56:05.196Z",
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2854,7 +2874,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2874,7 +2894,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
+  },
+  {
+   "title": "AI Now Polska Webinar #9",
+   "start": "2027-01-19T11:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "webinář",
+   "url": "https://www.meetup.com/ainow-polska/events/317832370/",
+   "organizer": "AI Now Polska",
+   "description": "AI Now Polska Webinar 9 Data: 19 stycznia 2027 Godzina: 11:00 - 12:45 Miejsce: Online (ClickMeeting) Koszt: Bezpłatne (wymagana rejestracja) Q&A: po każdej prelekcji 🕒 Agenda spotkania: 11:00 11:05 \\| Intro 11:05 11:40 \\| Prelekcja \\1: “Kod źródłowy zaginął\\. Ile wiedzy o systemie odtworzy AI?“ Piotr Piasecki 11:40 12:00 \\| Lightning Talk: “Intent\\.md: wymagania\\, które agent może sprawdzić” Aleksandra Goryczka…",
+   "image": "https://secure.meetupstatic.com/photos/event/c/a/c/c/highres_537591916.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "e0483cb41b",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-24T21:56:05.196Z",
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2897,7 +2937,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2917,7 +2957,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -3012,7 +3052,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-24T16:20:26.858Z"
+   "lastSeen": "2026-12-24T21:56:05.196Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
