@@ -8,27 +8,8 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:3fa3ca1049@meetupradar
-DTSTAMP:20261224T122000Z
-DTSTART:20261223T160000Z
-DTEND:20261223T180000Z
-SUMMARY:Build Once\, Sell Daily: The AI Funnel for Startup Founders [ONLI
- NE]
-LOCATION:Online
-DESCRIPTION:Founders spend too much time selling the same thing by hand. 
- Aida shows how to build a funnel with Claude once and let it present\, q
- ualify and follow up every day. Aida uses a well-known study on choice\,
-  a client example and her own team's funnel to show what a simple route 
- from first click to repeat purchase looks like\, then opens the real fun
- nel and goes through it page by page. What we'll cover: • The steps ev
- ery…\n\nhttps://www.meetup.com/berlin-ai-startup-founders-club/events/
- 317766895/
-URL:https://www.meetup.com/berlin-ai-startup-founders-club/events/3177668
- 95/
-END:VEVENT
-BEGIN:VEVENT
 UID:3a9721d6bf@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
 SUMMARY:Local AI Is 'a Curiosity at Best'. We Make It Read Invoices in Mi
@@ -45,7 +26,7 @@ URL:https://www.meetup.com/jug-oberpfalz/events/317557062/
 END:VEVENT
 BEGIN:VEVENT
 UID:095de45ece@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20261224T160000Z
 DTEND:20261224T180000Z
 SUMMARY:AIDataTech Connect: Global Virtual Networking Event for AI\, Data
@@ -62,7 +43,7 @@ URL:https://www.meetup.com/ac-muc/events/317703392/
 END:VEVENT
 BEGIN:VEVENT
 UID:a20941f8a5@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20261230T200000Z
 DTEND:20261230T220000Z
 SUMMARY:Edit Faster\, Post More: An AI Video Class for the New Year [ONLI
@@ -81,7 +62,7 @@ URL:https://www.meetup.com/berlin-ai-startup-founders-club/events/3178497
 END:VEVENT
 BEGIN:VEVENT
 UID:0ca9aa6592@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270105T013000Z
 DTEND:20270105T033000Z
 SUMMARY:FREE LIVE CLASS: AI-Empowered Business Analyst\, Product Owner & 
@@ -100,7 +81,7 @@ URL:https://www.meetup.com/kanban-user-gruppe-osterreich/events/317943036
 END:VEVENT
 BEGIN:VEVENT
 UID:11f5823896@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270106T170000Z
 DTEND:20270106T190000Z
 SUMMARY:Agentic AI for Absolute Beginners (3 live online sessions)
@@ -116,7 +97,7 @@ URL:https://www.meetup.com/airealist/events/317648023/
 END:VEVENT
 BEGIN:VEVENT
 UID:b6ad3d5ed4@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270106T180000Z
 DTEND:20270106T200000Z
 SUMMARY:Become an AI Builder in 2027: Inside the ODSC AI Accelerator
@@ -133,7 +114,7 @@ URL:https://www.meetup.com/berlin-data-science-odsc/events/317671305/
 END:VEVENT
 BEGIN:VEVENT
 UID:e0e406cae0@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270107T140000Z
 DTEND:20270107T160000Z
 SUMMARY:From AI-Assisted Migration to Conversational Analytics with Snowf
@@ -150,7 +131,7 @@ URL:https://www.meetup.com/warsaw-enterprise-ai/events/317772545/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d6a1ac7b7@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270111T170000Z
 DTEND:20270111T190000Z
 SUMMARY:4. AI Leadership Meetup München
@@ -166,7 +147,7 @@ URL:https://www.meetup.com/ai-leadership/events/316980135/
 END:VEVENT
 BEGIN:VEVENT
 UID:429c0eda9d@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270111T190000Z
 DTEND:20270111T210000Z
 SUMMARY:📺🎙️Agents\, Clouds\, Java\, Web\, LLMs 👉 154th airhack
@@ -183,7 +164,7 @@ URL:https://www.meetup.com/airhacks/events/317748426/
 END:VEVENT
 BEGIN:VEVENT
 UID:4dedae7696@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270113T170000Z
 DTEND:20270113T190000Z
 SUMMARY:🎬 "Come funzionano gli LLM" con Stefano Bussolon
@@ -200,7 +181,7 @@ URL:https://www.meetup.com/scrum-agile-milano-sam/events/316909502/
 END:VEVENT
 BEGIN:VEVENT
 UID:955d2c737c@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270114T160000Z
 DTEND:20270114T180000Z
 SUMMARY:Simplifying and securing Agent Identity with an AI Gateway
@@ -216,7 +197,7 @@ URL:https://www.meetup.com/kong-vienna/events/317834981/
 END:VEVENT
 BEGIN:VEVENT
 UID:0daede55e6@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270114T170000Z
 DTEND:20270114T190000Z
 SUMMARY:Jan 14 - MCP\, Agents and Skills Meetup
@@ -234,7 +215,7 @@ URL:https://www.meetup.com/munchen-ai-machine-learning-and-computer-visio
 END:VEVENT
 BEGIN:VEVENT
 UID:30ec7caac8@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270119T170000Z
 DTEND:20270119T190000Z
 SUMMARY:Women in AI Austria - DSC Edition
@@ -250,7 +231,7 @@ URL:https://www.meetup.com/women-in-ai-austria/events/317035013/
 END:VEVENT
 BEGIN:VEVENT
 UID:b798008804@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270128T090000Z
 DTEND:20270128T110000Z
 SUMMARY:AI Is Accelerating Software Delivery — But Who Is Governing It?
@@ -266,7 +247,7 @@ URL:https://www.meetup.com/codenow/events/317479218/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f9655cafc@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270220
 SUMMARY:HUMAN – Global AI & HR Conference 2027
@@ -279,7 +260,7 @@ URL:https://www.mentessa.com/event/human-conference-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:023d2c78cd@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270224
 SUMMARY:AAAI-27 – AAAI Conference on Artificial Intelligence
@@ -292,7 +273,7 @@ URL:https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/
 END:VEVENT
 BEGIN:VEVENT
 UID:df31017f25@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270227T170000Z
 DTEND:20270228T000000Z
 SUMMARY:Hack-Nation Global AI Hackathon 8
@@ -304,7 +285,7 @@ URL:https://hack-nation.ai/start
 END:VEVENT
 BEGIN:VEVENT
 UID:2a17a55c43@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART:20270330T160000Z
 DTEND:20270331T220000Z
 SUMMARY:Agentic AI Conference 2027
@@ -317,7 +298,7 @@ URL:https://datasciencedojo.com/agentic-ai-conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:4fb9a52651@meetupradar
-DTSTAMP:20261224T122000Z
+DTSTAMP:20261224T162100Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270513
 SUMMARY:ODSC AI East 2027 Virtual
