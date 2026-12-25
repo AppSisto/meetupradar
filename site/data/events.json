@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-25T12:05:04.893Z",
+ "updatedAt": "2026-12-25T16:26:47.806Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 166
+   "count": 172
   },
   {
    "name": "Luma",
@@ -17,81 +17,9 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNQz3hc5GBrAxA9pm7zq\"}"
   }
  ],
  "events": [
-  {
-   "title": "AI for Health: Jak umělá inteligence mění zdravotnictví",
-   "start": "2026-11-10T16:30:00+01:00",
-   "online": false,
-   "hybrid": false,
-   "city": "Praha",
-   "venue": "Merck Sharp & Dohme s.r.o.",
-   "address": "Na Valentince 3336/4, Smíchov, 150 00 Praha-Praha 5, Czechia",
-   "type": "meetup",
-   "url": "https://www.meetup.com/msd-it-meet-ups/events/317056873/",
-   "organizer": "MSD Meet Ups",
-   "description": "AI for Health: Jak umělá inteligence mění zdravotnictví Umělá inteligence stále více nachází využití v diagnostice, zdravotní péči i při zefektivňování procesů. AI for Health propojí zdravotníky, technologické inovátory a zástupce pacientů, aby společně představili praktické aplikace AI, diskutovali její příležitosti i rizika a hledali podmínky pro její odpovědné a důvěryhodné využití. Akce je součástí festivalu Dny…",
-   "image": "https://secure.meetupstatic.com/photos/event/9/3/7/b/highres_536737755.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "b90e4ade8e",
-   "allDay": false,
-   "region": "praha",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-10T16:27:16.763Z"
-  },
-  {
-   "title": "GenAI Community – Codeforce Edition (Virtual)",
-   "start": "2026-11-10T17:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/ai-austria/events/316948811/",
-   "organizer": "AI Austria Meetup",
-   "description": "The Codeforce Returns: Self Advancing Context! 🧠 🛠️ How can a new agent benefit from a correction you already made? This time, Mario Deubler joins the GenAI-Codeforce with Self Advancing Context in the Age of Agents. Every agent task can produce both useful work and a tested improvement to future work. Mario will show how corrections can become durable memory and reusable methods. Fresh tasks test those lessons…",
-   "image": "https://secure.meetupstatic.com/photos/event/e/4/0/4/highres_532558372.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "db4ad52726",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-10T16:27:16.763Z"
-  },
-  {
-   "title": "Pozvánka na 5. setkání Embedded AI komunity v Brně ",
-   "start": "2026-11-10T17:00:00+01:00",
-   "online": false,
-   "hybrid": false,
-   "city": "Brno",
-   "venue": "Tržnice Brno",
-   "address": "14, Zelný trh 250, 602 00 Brno-střed-Brno-město, Czechia",
-   "type": "meetup",
-   "url": "https://www.meetup.com/brno-embedded-ai-community/events/316974327/",
-   "organizer": "Brno Embedded AI Community",
-   "description": "Embedded AI v praxi: Bezpečnost, doprava a vesmírné technologie Zveme vás na další setkání Embedded AI komunity v Brně, které tentokrát propojí umělou inteligenci, kybernetickou bezpečnost, embedded vývoj a dopravní a vesmírné technologie. Setkáme se 10\\. listopadu 2026 od 17:00 v prostorách Centra VUT Tržnice v Brně. Akce se koná pod záštitou FEKT VUT a VUT Tržnice a je součástí festivalu Dny AI 2026. Čekají vás…",
-   "image": "https://secure.meetupstatic.com/photos/event/9/5/0/e/highres_536618158.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "5d59549ab0",
-   "allDay": false,
-   "region": "cz",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-10T16:27:16.763Z"
-  },
   {
    "title": "UX Tuesday: Prototyping in the Age of AI: Is that fake or real?",
    "start": "2026-11-10T18:00:00+01:00",
@@ -2718,7 +2646,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2738,7 +2666,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2758,7 +2686,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2778,7 +2706,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2798,7 +2726,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2840,7 +2768,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T15:41:42.062Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
@@ -2860,7 +2788,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2880,7 +2808,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2900,7 +2828,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2920,7 +2848,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2943,7 +2871,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2963,7 +2891,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -3058,7 +2986,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-25T12:05:04.893Z"
+   "lastSeen": "2026-12-25T16:26:47.806Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
