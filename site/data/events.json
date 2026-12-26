@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-26T11:36:42.440Z",
+ "updatedAt": "2026-12-26T15:37:44.160Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 158
+   "count": 152
   },
   {
    "name": "Luma",
@@ -17,12 +17,6 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQGdjqLdcE56JTtMyTd6\"}"
   }
  ],
  "events": [
@@ -2591,7 +2585,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2611,7 +2605,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2631,7 +2625,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2651,7 +2645,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2671,7 +2665,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2713,7 +2707,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T15:41:42.062Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
@@ -2733,7 +2727,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2753,7 +2747,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2773,7 +2767,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2793,7 +2787,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2816,7 +2810,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2836,7 +2830,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2931,7 +2925,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-26T11:36:42.440Z"
+   "lastSeen": "2026-12-26T15:37:44.160Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
