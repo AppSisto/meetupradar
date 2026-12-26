@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-26T15:37:44.160Z",
+ "updatedAt": "2026-12-26T20:45:13.264Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 152
+   "count": 158
   },
   {
    "name": "Luma",
@@ -20,132 +20,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Leading AI Transformation: People, Culture & Strategy",
-   "start": "2026-11-11T17:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/baig-academy-of-ai/events/317191911/",
-   "organizer": "Baig Academy of AI",
-   "description": "What you'll learn Plan AI Leadership & Machine Delegation Transition from micromanagement to outcome orchestration; core discipline for steering hybrid human-machine teams. Cognitive Ergonomics & Wellbeing Prevent the \"efficiency trap\", digital burnout. Reclaim weekly bandwidth with AI as a cognitive shock absorber. Synthetic Teaming & Agent Dynamics AI agents as active collaborators - define accountability,…",
-   "image": "https://secure.meetupstatic.com/photos/event/9/d/7/2/highres_536860306.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "62d2a1a466",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-11T17:02:24.208Z"
-  },
-  {
-   "title": "Brno [🍺]: Jak zůstat relevantní jako vývojář v éře AI",
-   "start": "2026-11-11T18:00:00+01:00",
-   "online": false,
-   "hybrid": false,
-   "city": "Brno",
-   "venue": "Music Lab",
-   "address": "Opletalova 1/1, Brno-město, 602 00 Brno-Brno-střed, Czechia",
-   "type": "meetup",
-   "url": "https://www.meetup.com/frontendisti/events/317146013/",
-   "organizer": "Frontendisti.cz",
-   "description": "Klient si dnes změnu designu udělá v AI nástroji sám a firmy od vývojářů čekají něco jiného než před dvěma lety. Co se tedy ještě vyplatí učit a v čem zůstává frontendista nenahraditelný? Propojíme zkušenosti z českých firem, recruitingu a Silicon Valley a probereme, jak AI zrychluje vývoj produktů, mění očekávání firem a přepisuje, co znamená být „dobrý” vývojář nebo specialista. Marián Hurta: Jak zůstat relevantní…",
-   "image": "https://secure.meetupstatic.com/photos/event/d/9/e/b/highres_536815787.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "08dd858bfc",
-   "allDay": false,
-   "region": "cz",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-11T17:02:24.208Z"
-  },
-  {
-   "title": "Google AI Deep Dive (Ep 5) - Discriminative (Jev/DiffusionGemma) models",
-   "start": "2026-11-11T18:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/vienna-ai/events/317104140/",
-   "organizer": "Vienna AI",
-   "description": "Important: Register on the event website to receive the joining link. (rsvp on meetup will NOT receive anything). This is virtual event for our AI global community, please double-check your local time. Can't make it live? Register anyway to receive the webinar recording. The AI Deep Dive Series is a hands-on virtual initiative designed to empower developers to architect the next generation of Agentic AI. Moving…",
-   "image": "https://secure.meetupstatic.com/photos/event/d/3/c/a/highres_536754218.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "174432616f",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-11T17:02:24.208Z"
-  },
-  {
-   "title": "Nov 11 - AI, ML and Computer Vision Meetup",
-   "start": "2026-11-11T18:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/316572590/",
-   "organizer": "Berlin AI Machine Learning and Computer Vision Meetup",
-   "description": "Join our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision. Time, Date and Location Nov 11, 2026 9:00 AM - 11:00 AM PST Online. Register for the Zoom! Agentic RAG: Beyond Retrieve-and-Generate Retrieval-Augmented Generation (RAG) has become the default pattern for grounding large language models in external knowledge, but most implementations still follow a rigid…",
-   "image": "https://secure.meetupstatic.com/photos/event/2/9/6/0/highres_536590592.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "d2a461d718",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-11T17:02:24.208Z"
-  },
-  {
-   "title": "Praha [🍺 a ☕️Lajka]: Nowwwinky, Generative UI, vibe coding a hry u piva",
-   "start": "2026-11-11T18:00:00+01:00",
-   "online": false,
-   "hybrid": false,
-   "city": "Praha",
-   "venue": "Lajka pivovar - café",
-   "address": "U Akademie 366/11, 170 00 Praha 7-Bubeneč, Czechia",
-   "type": "meetup",
-   "url": "https://www.meetup.com/frontendisti/events/317106674/",
-   "organizer": "Frontendisti.cz",
-   "description": "Podzim je v plném proudu a my se vracíme do pivovaru Lajka. Tentokrát jsme ale program trochu překopali. Méně sezení a tichého poslouchání, více prostoru na pivo, lidi okolo a debaty o tom, co hýbe webem. Talky budou kratší, pauzy delší a mezitím pár jednoduchých her. Večerem nás provede Karolína Vyskočilová. Vezměte s sebou dobrou náladu a přijďte! Budeme se scházet postupně od 18:00 a od 18:30 máme na programu: 📰…",
-   "image": "https://secure.meetupstatic.com/photos/event/d/b/5/4/highres_536756148.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "794e5d92c9",
-   "allDay": false,
-   "region": "praha",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-11T17:02:24.208Z"
-  },
-  {
-   "title": "From Chatbots to Agents and Beyond: What's Next for AI?",
-   "start": "2026-11-11T19:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/ai-builders-curious-minds-central-europe/events/317161531/",
-   "organizer": "AI Builders & Curious Minds | Slovakia",
-   "description": "AI agents that can write code, use tools, and even operate computers on their own? And here's an even more interesting question: What happens when AI agents start working together, rather than operating separately? AI is evolving incredibly fast. Just a few years ago, we were amazed that ChatGPT could hold a conversation. Today, AI agents can build applications, execute tasks, and interact with real-world systems.…",
-   "image": "https://secure.meetupstatic.com/photos/event/d/5/5/7/highres_536814615.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "59f52ac49d",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-10T22:15:56.881Z"
-  },
   {
    "title": "AI automatizace a kyberbezpečnost – Česká Třebová 2026 (Dny AI)",
    "start": "2026-11-12",
@@ -2585,7 +2459,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2605,7 +2479,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2625,7 +2499,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2645,7 +2519,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2665,7 +2539,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2707,7 +2581,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T15:41:42.062Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
@@ -2727,7 +2601,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2747,7 +2621,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2767,7 +2641,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2787,7 +2661,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2810,7 +2684,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2830,7 +2704,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2925,7 +2799,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-26T15:37:44.160Z"
+   "lastSeen": "2026-12-26T20:45:13.264Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
