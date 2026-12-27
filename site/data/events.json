@@ -1,22 +1,21 @@
 {
- "updatedAt": "2026-12-27T15:59:57.330Z",
+ "updatedAt": "2026-12-27T21:21:31.007Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 152
+   "count": 167
   },
   {
    "name": "Luma",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "count": 0,
-   "error": "žádná stránka se nenačetla"
+   "ok": true,
+   "count": 22
   }
  ],
  "events": [
@@ -34,69 +33,6 @@
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
    "lastSeen": "2026-11-11T12:39:03.678Z"
-  },
-  {
-   "title": "AI 4 DEV — 11/2026 @ Brno",
-   "start": "2026-11-12T18:00:00+01:00",
-   "online": false,
-   "hybrid": false,
-   "city": "Brno",
-   "venue": "Restarace U Lucerny",
-   "address": "Veveří 20",
-   "type": "meetup",
-   "url": "https://www.meetup.com/ai-4-dev/events/317207589/",
-   "organizer": "AI 4 DEV",
-   "description": "Potkáme se a dáme si dva kratší talky, které mají za úkol hlavně otevřít diskuzi. Tohle není přednáška ve škole – je to prostor pro zvídavce, kteří chtějí sdílet, ptát se a posouvat se dál. Vezmi s sebou nápady, otázky nebo jen chuť potkat další lidi, kteří přemýšlejí podobně. talks: 🎤 Jak jsem automatizoval video strih - chemiX 🎤 Pi agent Lukas Chylik Vibecoders vítáni :huggin-face: MCP EVERYWHERE",
-   "image": "https://secure.meetupstatic.com/photos/event/c/e/d/f/highres_536872959.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "03ee221907",
-   "allDay": false,
-   "region": "cz",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-12T17:30:32.618Z"
-  },
-  {
-   "title": "ChatGPT, Claude or Gemini? Make AI Useful in 60 Minutes",
-   "start": "2026-11-12T18:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/baig-academy-of-ai/events/317297747/",
-   "organizer": "Baig Academy of AI",
-   "description": "What you'll learn Get answers you can use, actually See why AI gives incorrect answers, practise habits that make its responses more useful. No \"the AI lied to me\" again. Pick the right AI for the job Compare ChatGPT, Claude, Gemini and Copilot for writing, research, images and fact-checking. Hand AI part of your everyday work Emails, documents, meeting prep: see live what AI can take off your desk this week, and…",
-   "image": "https://secure.meetupstatic.com/photos/event/b/f/3/8/highres_536988952.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "322f97fb9d",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-11T17:51:32.046Z",
-   "lastSeen": "2026-11-12T17:30:32.618Z"
-  },
-  {
-   "title": "WUD Austria 2026: Designing a Sustainable Future with Ethical AI",
-   "start": "2026-11-12T18:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/uxvienna/events/317318868/",
-   "organizer": "UX VIENNA: Free In-Person User Experience Events 👩🦸‍",
-   "description": "UX communities all over Austria come together to organize one collaborative event for World Usability Day 2026. We are hosting the event fully remote - so you can attend from anywhere around the globe! Join us at the World Usability Day Austria 2026! You can watch our live stream on YouTube via https://youtube.com/live/jjZ7kqgq0ts without registration any time. To join via Zoom, please register here:…",
-   "image": "https://secure.meetupstatic.com/photos/event/1/c/8/2/highres_537007298.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "e9f5d51866",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-12T17:30:32.618Z"
   },
   {
    "title": "AI Business Roundtable: Jak dostat AI do každodenního provozu firmy",
@@ -2424,7 +2360,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2444,7 +2380,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2464,7 +2400,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2484,7 +2420,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2504,7 +2440,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2546,7 +2482,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T15:41:42.062Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
@@ -2566,7 +2502,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2586,7 +2522,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2606,7 +2542,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2626,7 +2562,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2649,7 +2585,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2669,7 +2605,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2764,7 +2700,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-27T15:59:57.330Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
@@ -2800,7 +2736,7 @@
    "id": "ebc7bb63f9",
    "region": "praha",
    "firstSeen": "2026-11-11T13:02:36.557Z",
-   "lastSeen": "2026-12-25T21:54:55.280Z"
+   "lastSeen": "2026-12-27T21:21:31.007Z"
   },
   {
    "title": "HUMAN – Global AI & HR Conference 2027",
