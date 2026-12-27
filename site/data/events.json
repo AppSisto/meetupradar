@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-26T20:45:13.264Z",
+ "updatedAt": "2026-12-27T11:43:06.390Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 158
+   "count": 147
   },
   {
    "name": "Luma",
@@ -17,24 +17,15 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
+  },
+  {
+   "name": "AI hledání",
+   "ok": false,
+   "count": 0,
+   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSAvxtC5haNkCuby5RNX\"}"
   }
  ],
  "events": [
-  {
-   "title": "AI automatizace a kyberbezpečnost – Česká Třebová 2026 (Dny AI)",
-   "start": "2026-11-12",
-   "allDay": true,
-   "online": false,
-   "city": "Česká Třebová",
-   "type": "akce",
-   "url": "https://dny.ai/en",
-   "description": "Regionální akce festivalu Dny AI o AI automatizaci a kybernetické bezpečnosti.",
-   "source": "AI hledání",
-   "id": "da4eb4b19d",
-   "region": "cz",
-   "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-11-11T12:39:03.678Z"
-  },
   {
    "title": "Update Conference Prague 2026",
    "start": "2026-11-12",
@@ -49,26 +40,6 @@
    "region": "online",
    "firstSeen": "2026-11-11T12:39:03.678Z",
    "lastSeen": "2026-11-11T12:39:03.678Z"
-  },
-  {
-   "title": "Webinar: The Companies That Survive AI  May Not Be the Ones With the Best AI",
-   "start": "2026-11-12T10:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "webinář",
-   "url": "https://www.meetup.com/codenow/events/317309800/",
-   "organizer": "CodeNOW",
-   "description": "Please note: Our webinar has been rescheduled to Thursday, November 12, at the same time. We apologize for the change! Details: As access to powerful AI becomes increasingly widespread, simply having good AI will cease to be much of a differentiator. The harder question is whether an organization can actually absorb AI into the way it operates, governs technology, makes decisions and delivers change. What we will…",
-   "image": "https://secure.meetupstatic.com/photos/event/4/6/c/7/highres_536478119.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "c9f207c74d",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-12T09:00:08.831Z"
   },
   {
    "title": "AI 4 DEV — 11/2026 @ Brno",
@@ -2459,7 +2430,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2479,7 +2450,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2499,7 +2470,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2519,7 +2490,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2539,7 +2510,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2581,7 +2552,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T15:41:42.062Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
@@ -2601,7 +2572,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2621,7 +2592,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2641,7 +2612,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2661,7 +2632,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2684,7 +2655,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2704,7 +2675,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2799,7 +2770,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-26T20:45:13.264Z"
+   "lastSeen": "2026-12-27T11:43:06.390Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
