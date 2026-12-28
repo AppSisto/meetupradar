@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-27T21:21:31.007Z",
+ "updatedAt": "2026-12-28T14:06:10.723Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 167
+   "count": 157
   },
   {
    "name": "Luma",
@@ -14,62 +14,18 @@
   },
   {
    "name": "Eventbrite",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "count": 0,
+   "error": "žádná stránka se nenačetla"
+  },
+  {
+   "name": "AI hledání",
+   "ok": false,
+   "count": 0,
+   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUFefjx1nUfysiFCGadm\"}"
   }
  ],
  "events": [
-  {
-   "title": "Update Conference Prague 2026",
-   "start": "2026-11-12",
-   "end": "2026-11-13",
-   "allDay": true,
-   "online": true,
-   "type": "konference",
-   "url": "https://www.communitydays.org/event/2026-11-12/update-conference-prague-2026",
-   "description": "Největší .NET konference v ČR. Má 4 sekce a přes 40 přednášek mimo jiné o AI, cloudu a bezpečnosti, lze se připojit i přes stream.",
-   "source": "AI hledání",
-   "id": "789b2d9b7e",
-   "region": "online",
-   "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-11-11T12:39:03.678Z"
-  },
-  {
-   "title": "AI Business Roundtable: Jak dostat AI do každodenního provozu firmy",
-   "start": "2026-11-13",
-   "end": "2026-11-13",
-   "allDay": true,
-   "online": false,
-   "city": "Praha",
-   "venue": "City Tower",
-   "address": "Hvězdova, Praha 4",
-   "type": "akce",
-   "url": "https://www.eventbrite.com/e/ai-business-roundtable-jak-dostat-ai-do-kazdodenniho-provozu-firmy-tickets-2002506427631",
-   "description": "V rámci akce DNY AI pořádáme další setkání okolo kulatého stolu. Debata s odborníky, co AI use case potřebuje aby fungoval v ostrém provozu.",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195941014%2F1304081735333%2F1%2Foriginal.20261016-132143?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.566&fp-y=0.312&s=1b6b343eaece2c4516be34d4556e2126",
-   "source": "Eventbrite",
-   "id": "58dfef022e",
-   "region": "praha",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-13T09:00:07.965Z"
-  },
-  {
-   "title": "Interdisciplinary Hackathon by AI Tinkerers Prague × Dny.AI",
-   "start": "2026-11-13",
-   "end": "2026-11-13",
-   "allDay": true,
-   "online": false,
-   "city": "Praha",
-   "type": "hackathon",
-   "url": "https://hackathonhub.eu/events/interdisciplinary-hackathon-by-ai-tinkerers-prague-dny-ai-prague-2026",
-   "organizer": "AI Tinkerers Prague × Dny.AI",
-   "description": "Mezioborový hackathon pro týmy 2–4 lidí, které staví praktické AI agenty na automatizaci běžných úkolů. Probíhá v angličtině.",
-   "source": "AI hledání",
-   "id": "4c4983d518",
-   "region": "praha",
-   "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-11-11T12:39:03.678Z"
-  },
   {
    "title": "Build & Learn: From Data Science to AI Engineering Week 7(ONLINE DEMO)",
    "start": "2026-11-14T10:00:00+01:00",
@@ -2360,7 +2316,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2380,7 +2336,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2400,7 +2356,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2420,7 +2376,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2440,7 +2396,26 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
+  },
+  {
+   "title": "Brown Bag Lunch: Running Local LLMs on Your Laptop’s NPU with FastFlowLM",
+   "start": "2027-01-12T12:30:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/wiesbaden-python-ai/events/317989409/",
+   "organizer": "Wiesbaden Python AI Group",
+   "description": "",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "280bc3a018",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-28T14:06:10.723Z",
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2502,7 +2477,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2522,7 +2497,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2530,10 +2505,10 @@
    "online": true,
    "hybrid": false,
    "type": "meetup",
-   "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317403925/",
-   "organizer": "München AI, Machine Learning and Computer Vision Meetup",
+   "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317403955/",
+   "organizer": "Berlin AI Machine Learning and Computer Vision Meetup",
    "description": "Join our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision. Date, Time and Location Jan 14, 2027 9:00 AM - 11:00 AM PST Online. Register for the Zoom! From Demo to Production: Testing, Scaling and Securing AI Agents with Spring AI Your agent works perfectly in the demo. Then in production it gives a wrong answer and nobody can tell why, token costs spike, it slows to…",
-   "image": "https://secure.meetupstatic.com/photos/event/c/5/4/1/highres_537290497.jpeg",
+   "image": "https://secure.meetupstatic.com/photos/event/c/5/4/e/highres_537290510.jpeg",
    "price": {
     "free": true
    },
@@ -2542,7 +2517,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2562,7 +2537,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2585,7 +2560,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2605,7 +2580,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2700,7 +2675,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-27T21:21:31.007Z"
+   "lastSeen": "2026-12-28T14:06:10.723Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
