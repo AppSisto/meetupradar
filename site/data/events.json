@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-28T14:06:10.723Z",
+ "updatedAt": "2026-12-28T19:56:50.707Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 157
+   "count": 159
   },
   {
    "name": "Luma",
@@ -17,12 +17,6 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUFefjx1nUfysiFCGadm\"}"
   }
  ],
  "events": [
@@ -2316,7 +2310,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2336,7 +2330,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2356,7 +2350,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2376,7 +2370,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2396,7 +2390,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "Brown Bag Lunch: Running Local LLMs on Your Laptop’s NPU with FastFlowLM",
@@ -2415,7 +2409,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T14:06:10.723Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2477,7 +2471,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
+  },
+  {
+   "title": "Harness engineering for testers: Connecting an AI agent to real testing tools",
+   "start": "2027-01-14T15:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/shiftsync-prague/events/317990368/",
+   "organizer": "ShiftSync Prague - QA & Software Testing Community",
+   "description": "To participate in the webinar, please complete free registration here. Your speaker: Rahul Parwal | LinkedIn Every team now has access to the same AI models. What makes an agent useful, safe or dangerous is everything you build around it: the harness. An AI model is a horse. Strong, fast, and with no idea where you want to go. The harness is the prompts, the context, the tools, the limits, and the human holding the…",
+   "image": "https://secure.meetupstatic.com/photos/event/6/e/2/f/highres_537748207.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "c620578209",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-28T19:56:50.707Z",
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2497,7 +2511,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2517,7 +2531,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2537,7 +2551,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2560,7 +2574,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2580,7 +2594,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2601,6 +2615,28 @@
    "region": "praha",
    "firstSeen": "2026-11-14T12:05:07.547Z",
    "lastSeen": "2026-11-14T12:05:07.547Z"
+  },
+  {
+   "title": "IT(aj ty) mezi knihami 21.1.2027",
+   "start": "2027-01-21T17:00:00+01:00",
+   "online": false,
+   "hybrid": false,
+   "city": "Vsetín",
+   "venue": "Masarykova veřejná knihovna Vsetín - Dolní náměstí",
+   "address": "Dolní náměstí 1356",
+   "type": "meetup",
+   "url": "https://www.meetup.com/it-mezi-knihami/events/317725705/",
+   "organizer": "IT(aj ty) mezi knihami",
+   "description": "Zveme vás na další setkání komunity IT(aj ty) mezi knihami, které se uskuteční ve čtvrtek 21. ledna od 17:00 v hlavní budově Masarykovy veřejné knihovny Vsetín na Dolním náměstí. Jak vzniká vlastní AI platforma v průmyslové firmě na Vsetíně? Jak může umělá inteligence výrazně zrychlit vývoj embedded systémů, aniž by utrpěla jejich kvalita? A jak propojit 3D tisk, webové technologie a svět aut na dálkové ovládání?…",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "4497d5fb7d",
+   "allDay": false,
+   "region": "cz",
+   "firstSeen": "2026-12-28T19:56:50.707Z",
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "AI Coding Dojo: AI harness",
@@ -2675,7 +2711,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-28T14:06:10.723Z"
+   "lastSeen": "2026-12-28T19:56:50.707Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
