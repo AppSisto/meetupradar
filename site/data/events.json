@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:27:08.991Z",
+ "updatedAt": "2026-12-29T17:06:11.814Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
@@ -17,12 +17,6 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiW6UhzKY8nRn4AQpCX3y\"}"
   }
  ],
  "events": [
@@ -2296,7 +2290,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2316,7 +2310,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2336,7 +2330,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2356,7 +2350,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2376,7 +2370,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "Brown Bag Lunch: Running Local LLMs on Your Laptop’s NPU with FastFlowLM",
@@ -2395,7 +2389,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T14:06:10.723Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2457,7 +2451,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "Harness engineering for testers: Connecting an AI agent to real testing tools",
@@ -2477,7 +2471,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T19:56:50.707Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2497,7 +2491,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2517,7 +2511,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "Women in AI Austria Lightning Talks | Season 2 – Episode 2",
@@ -2537,7 +2531,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-29T13:27:08.991Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2580,7 +2574,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2600,7 +2594,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2642,7 +2636,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-28T19:56:50.707Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "AI Coding Dojo: AI harness",
@@ -2717,7 +2711,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-29T13:27:08.991Z"
+   "lastSeen": "2026-12-29T17:06:11.814Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
