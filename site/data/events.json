@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-28T19:56:50.707Z",
+ "updatedAt": "2026-12-29T13:27:08.991Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 159
+   "count": 155
   },
   {
    "name": "Luma",
@@ -17,29 +17,15 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
+  },
+  {
+   "name": "AI hledání",
+   "ok": false,
+   "count": 0,
+   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiW6UhzKY8nRn4AQpCX3y\"}"
   }
  ],
  "events": [
-  {
-   "title": "Build & Learn: From Data Science to AI Engineering Week 7(ONLINE DEMO)",
-   "start": "2026-11-14T10:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/build-learn-data-science-saturdays/events/316622518/",
-   "organizer": "✨Build & Learn: AI with Coffee☕  ✨",
-   "description": "📅 Week 7: Demo Day This is the final event in our seven-week AI Engineering program and we are doing it online. After building an end-to-end AI application step by step, it’s time to share what you created. This week, we’ll focus on presenting our projects and reflecting on the full development journey: This is the final event in our seven-week AI Engineering program. This week is about sharing what you built,…",
-   "image": "https://secure.meetupstatic.com/photos/event/1/4/b/7/highres_532445303.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "9cabca5de4",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-12T05:01:47.355Z"
-  },
   {
    "title": "Production AI Agents for Generative Media: Course Launch",
    "start": "2026-11-16T17:00:00+01:00",
@@ -2310,7 +2296,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2330,7 +2316,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2350,7 +2336,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2370,7 +2356,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2390,7 +2376,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-16T01:03:04.539Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "Brown Bag Lunch: Running Local LLMs on Your Laptop’s NPU with FastFlowLM",
@@ -2409,7 +2395,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T14:06:10.723Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2471,7 +2457,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "Harness engineering for testers: Connecting an AI agent to real testing tools",
@@ -2491,7 +2477,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T19:56:50.707Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2511,7 +2497,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2522,7 +2508,7 @@
    "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317403955/",
    "organizer": "Berlin AI Machine Learning and Computer Vision Meetup",
    "description": "Join our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision. Date, Time and Location Jan 14, 2027 9:00 AM - 11:00 AM PST Online. Register for the Zoom! From Demo to Production: Testing, Scaling and Securing AI Agents with Spring AI Your agent works perfectly in the demo. Then in production it gives a wrong answer and nobody can tell why, token costs spike, it slows to…",
-   "image": "https://secure.meetupstatic.com/photos/event/c/5/4/e/highres_537290510.jpeg",
+   "image": "https://secure.meetupstatic.com/photos/event/7/f/5/2/highres_537752594.jpeg",
    "price": {
     "free": true
    },
@@ -2531,7 +2517,27 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
+  },
+  {
+   "title": "Women in AI Austria Lightning Talks | Season 2 – Episode 2",
+   "start": "2027-01-18T18:00:00+01:00",
+   "online": true,
+   "hybrid": false,
+   "type": "meetup",
+   "url": "https://www.meetup.com/women-in-ai-austria/events/318004702/",
+   "organizer": "Women in AI Austria",
+   "description": "Lightning Talk EP. 02: Leading People in the Age of AI Trust, Teams and Next Generation AI is changing how we work faster than most organisations can adapt. What does that mean for the people who lead, and for the people being led? In this Lightning Talk, host Fatemeh-Shirin Asgari talks with Jascha Haak, project manager and consultant with 20+ years of experience in telecom and public sector projects, about: Trust:…",
+   "image": "https://secure.meetupstatic.com/photos/event/a/0/0/7/highres_537760967.jpeg",
+   "price": {
+    "free": true
+   },
+   "source": "Meetup",
+   "id": "8647487329",
+   "allDay": false,
+   "region": "online",
+   "firstSeen": "2026-12-29T13:27:08.991Z",
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2574,7 +2580,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2594,7 +2600,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2636,7 +2642,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-28T19:56:50.707Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "AI Coding Dojo: AI harness",
@@ -2711,7 +2717,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-28T19:56:50.707Z"
+   "lastSeen": "2026-12-29T13:27:08.991Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
