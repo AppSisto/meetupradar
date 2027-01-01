@@ -1,45 +1,31 @@
 {
- "updatedAt": "2026-12-31T22:37:36.079Z",
+ "updatedAt": "2027-01-01T13:33:08.815Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 162
+   "count": 158
   },
   {
    "name": "Luma",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "name": "Eventbrite",
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
+  },
+  {
+   "name": "AI hledání",
+   "ok": false,
+   "count": 0,
+   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibnNA1y97aPNo1jjDFJm\"}"
   }
  ],
  "events": [
-  {
-   "title": "AI Now Polska Webinar #7",
-   "start": "2026-11-17T11:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "webinář",
-   "url": "https://www.meetup.com/ainow-polska/events/316993779/",
-   "organizer": "AI Now Polska",
-   "description": "AI Now Polska Webinar 7 Data: 17 listopada 2026 Godzina: 11:00 - 12:45 Miejsce: Online (ClickMeeting) Koszt: Bezpłatne (wymagana rejestracja) Q&A: po każdej prelekcji 🕒 Agenda spotkania: 11:00 11:05 \\| Intro 11:05 11:40 \\| Prelekcja \\1: “Kawa jest gorąca\\, a AI popełnia błędy\\. Za co odpowiadamy my?” Sergiusz Rotman 11:40 12:00 \\| Lightning Talk: “Kiedy model nie powinien myśleć: System 1 vs System 2 na produkcji”…",
-   "image": "https://secure.meetupstatic.com/photos/event/9/9/6/2/highres_536619266.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "4bbfc38816",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-11T12:39:03.678Z",
-   "lastSeen": "2026-11-13T13:00:08.641Z"
-  },
   {
    "title": "Building AI Memory: From a Local Robot to a 1,000-Fly Hive Mind",
    "start": "2026-11-17T18:00:00+01:00",
@@ -2248,7 +2234,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-29T22:40:58.483Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Agentic AI for Absolute Beginners (3 live online sessions)",
@@ -2269,7 +2255,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2289,7 +2275,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2309,7 +2295,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2329,7 +2315,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2369,7 +2355,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-29T22:40:58.483Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Brown Bag Lunch: Running Local LLMs on Your Laptop’s NPU with FastFlowLM",
@@ -2388,7 +2374,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T14:06:10.723Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2450,7 +2436,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Harness engineering for testers: Connecting an AI agent to real testing tools",
@@ -2470,7 +2456,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T19:56:50.707Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2490,7 +2476,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2510,7 +2496,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Women in AI Austria Lightning Talks | Season 2 – Episode 2",
@@ -2530,7 +2516,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-29T13:27:08.991Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2550,7 +2536,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2573,7 +2559,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-09T18:51:34.127Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Women in AI Austria - DSC Edition",
@@ -2593,7 +2579,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2635,7 +2621,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-28T19:56:50.707Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "AI Coding Dojo: AI harness",
@@ -2710,7 +2696,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2026-12-31T22:37:36.079Z"
+   "lastSeen": "2027-01-01T13:33:08.815Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
