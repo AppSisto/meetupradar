@@ -1,11 +1,11 @@
 {
- "updatedAt": "2027-01-02T12:05:15.747Z",
+ "updatedAt": "2027-01-02T16:07:52.289Z",
  "aiAt": "2026-11-26T15:02:03.870Z",
  "sources": [
   {
    "name": "Meetup",
    "ok": true,
-   "count": 152
+   "count": 147
   },
   {
    "name": "Luma",
@@ -17,59 +17,9 @@
    "ok": false,
    "count": 0,
    "error": "žádná stránka se nenačetla"
-  },
-  {
-   "name": "AI hledání",
-   "ok": false,
-   "count": 0,
-   "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidZUJSdbCFTrNnnQDwYw\"}"
   }
  ],
  "events": [
-  {
-   "title": "Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet",
-   "start": "2026-11-18T17:00:00+01:00",
-   "online": true,
-   "hybrid": false,
-   "type": "meetup",
-   "url": "https://www.meetup.com/ac-muc/events/317102325/",
-   "organizer": "Analytics.Club Munich",
-   "description": "Join the global gathering of AI builders, researchers, and enthusiasts pushing the boundaries of agentic systems and multimodal intelligence. Connect every month for organic networking, 1-on-1 video chats, and powerful peer-to-peer exchanges across a flexible, open chat-based platform. Watch how it works: https://youtu.be/trmf6Gqs6FM What Is the Agentic AI Multimodal MonthlyMixer? The Agentic AI Multimodal…",
-   "image": "https://secure.meetupstatic.com/photos/event/d/4/7/6/highres_528234390.jpeg",
-   "price": {
-    "free": true
-   },
-   "source": "Meetup",
-   "id": "290111af83",
-   "allDay": false,
-   "region": "online",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-16T19:29:44.121Z"
-  },
-  {
-   "title": "Data Punkers 18: AI Agents Taking Over",
-   "start": "2026-11-18T17:00:00+01:00",
-   "online": false,
-   "hybrid": false,
-   "city": "Praha",
-   "venue": "Shoptet",
-   "address": "Pod Dráhou 1637/6",
-   "type": "meetup",
-   "url": "https://www.meetup.com/data-punkers/events/317297169/",
-   "organizer": "Prague Data Punkers",
-   "description": "Rádi bychom vás pozvali na další setkání naší datové komunity Data Punkers, které se tentokrát zaměří na téma jak AI agenti mění vývoj, automatizují procesy a přebírají práci, kterou dosud dělali lidé 🤖💻 Čeká vás večer věnovaný AI agentům v praxi — od automatizace reportingu a migrací datových systémů až po jejich zapojení do každodenního fungování firem. Žádné teoretické sliby ani AI hype — jen konkrétní use…",
-   "image": "https://secure.meetupstatic.com/photos/event/c/3/6/1/highres_536990017.jpeg",
-   "price": {
-    "free": false,
-    "text": "15 EUR"
-   },
-   "source": "Meetup",
-   "id": "33986de87d",
-   "allDay": false,
-   "region": "praha",
-   "firstSeen": "2026-11-10T14:51:37.845Z",
-   "lastSeen": "2026-11-18T17:56:32.468Z"
-  },
   {
    "title": "From Chatbots to Agents and Beyond: What's Next for AI?",
    "start": "2026-11-18T19:00:00+01:00",
@@ -2214,7 +2164,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-29T22:40:58.483Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Agentic AI for Absolute Beginners (3 live online sessions)",
@@ -2235,7 +2185,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-11T02:31:04.079Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -2255,7 +2205,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-14T22:21:02.208Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "From AI-Assisted Migration to Conversational Analytics with Snowflake",
@@ -2275,7 +2225,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-12T20:37:57.219Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "4. AI Leadership Meetup München",
@@ -2295,7 +2245,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-18T11:11:05.847Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "📺🎙️Agents, Clouds, Java, Web, LLMs 👉 154th airhacks.tv Q & A #airhacks",
@@ -2335,7 +2285,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-29T22:40:58.483Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Brown Bag Lunch: Running Local LLMs on Your Laptop’s NPU with FastFlowLM",
@@ -2354,7 +2304,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T14:06:10.723Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "AI konference eBRÁNA",
@@ -2416,7 +2366,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Harness engineering for testers: Connecting an AI agent to real testing tools",
@@ -2436,7 +2386,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-28T19:56:50.707Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Simplifying and securing Agent Identity with an AI Gateway",
@@ -2456,7 +2406,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-17T11:36:36.315Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -2476,7 +2426,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-22T16:37:57.376Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Women in AI Austria Lightning Talks | Season 2 – Episode 2",
@@ -2496,7 +2446,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-29T13:27:08.991Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "AI Now Polska Webinar #9",
@@ -2516,7 +2466,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-24T21:56:05.196Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "[UX Tuesday Brno] Agentic Design: Outcomes Over Interactions",
@@ -2539,7 +2489,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2027-01-02T12:05:15.747Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Brno UX Tuesday – Agentic Design: Outcomes Over Interactions",
@@ -2582,7 +2532,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-20T20:31:28.989Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "Kybernetická bezpečnost v době AI",
@@ -2624,7 +2574,7 @@
    "allDay": false,
    "region": "cz",
    "firstSeen": "2026-12-28T19:56:50.707Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "AI Coding Dojo: AI harness",
@@ -2664,7 +2614,7 @@
    "allDay": false,
    "region": "praha",
    "firstSeen": "2027-01-02T12:05:15.747Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "AI Walk and Talk – 4. setkání na Pustevnách",
@@ -2722,7 +2672,7 @@
    "allDay": false,
    "region": "online",
    "firstSeen": "2026-12-03T11:17:05.860Z",
-   "lastSeen": "2027-01-02T12:05:15.747Z"
+   "lastSeen": "2027-01-02T16:07:52.289Z"
   },
   {
    "title": "CIO Agenda 2027: Když stroje útočí",
